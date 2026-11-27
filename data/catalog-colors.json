@@ -9362,7 +9362,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/provoloka-dlya-dekora/%D0%BE%D0%BA%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D0%B2%D0%B8%D0%B9-%D0%B4%D1%80%D1%96%D1%82-%D0%B0%D1%81%D0%BE%D1%80%D1%82%D1%96-%D0%B4%D0%BB%D1%8F-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D1%83-30%D1%81%D0%BC%D1%8130148-6%D0%BC%D0%BC-95-100-%D1%88%D1%82-detail.html",
-    "title_uk": "Оксамитовий дріт асорті для декору 30смС30148 6мм/95-100 шт"
+    "title_uk": null
   },
   {
     "title": "Бархатная проволока для декора 30смх6мм/95-100 шт",
@@ -12386,7 +12386,7 @@
     "colors": [],
     "status": "review: no non-gray product pixels",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D1%96%D1%80%D1%8F-%D0%B2-%D0%BF%D0%B0%D1%87%D0%BA%D0%B0%D1%85/%D0%BF%D1%96%D1%80%D1%8F-%D0%B1%D1%96%D0%BB%D0%B5-%D1%82%D0%B0-%D1%87%D0%BE%D1%80%D0%BD%D0%B5/%D0%B1%D1%96%D0%BB%D1%96-%D0%BF%D1%83%D1%85%D0%BE%D0%B2%D1%96-%D1%81%D0%BF%D1%96%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%96-%D0%BF%D0%BE%D0%BB%D0%BE%D0%B2%D0%B8%D0%BD%D0%BA%D0%B8-%D0%BF%D1%96%D1%80%D1%8F-8-14%D1%81%D0%BC-100%D1%88%D1%82-detail.html",
-    "title_uk": "Білі пухові спіральні половинки пір'я 8-14см/100шт"
+    "title_uk": null
   },
   {
     "title": "Белые розы из латекса 6 см/1 шт",
@@ -23813,6 +23813,87 @@
     "status": "ok",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/biser-kitajskij/biser-6-400gr/seriya-neprozrachnyj-blestyashchij-r-6/%D0%B1%D0%B8%D1%81%D0%B5%D1%80-%D0%BF%D0%B0%D1%81%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BE%D1%82%D1%82%D0%B5%D0%BD%D0%BE%D0%BA-%D1%81%D0%B8%D1%80%D0%B5%D0%BD%D0%B5%D0%B2%D0%BE%D0%B3%D0%BE-6-400%D0%B3%D1%80-21-17534-detail.html",
     "title_uk": "Пастельний бузковий бісер 6/400гр M52/3"
+  },
+  {
+    "title": "Блеск ( лак ) для живых цветов 200 мл * Perfect",
+    "sku": "",
+    "product_url": "https://decor-opt.com.ua/novinki/sneg-lak-kraska-i-kley-dlya-cvetov/blesk-lak-dlya-zhivykh-tsvetov-200-ml-perfect-1215-detail.html",
+    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/%D0%98%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%2011120%20copy8_600x0.jpg",
+    "photo_index": 1,
+    "colors": [
+      {
+        "hex": "#6A883C",
+        "hue_deg": 83.7,
+        "hue_from_deg": 71.7,
+        "hue_to_deg": 95.7,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 44.9,
+        "lightness_to": 60.9,
+        "lab_hue_deg": 122.8,
+        "share": 0.6103,
+        "rgb": [
+          106,
+          136,
+          60
+        ],
+        "lab": [
+          52.86,
+          -23.67,
+          36.69
+        ]
+      },
+      {
+        "hex": "#D8D9DE",
+        "hue_deg": null,
+        "hue_from_deg": null,
+        "hue_to_deg": null,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 78.6,
+        "lightness_to": 94.6,
+        "lab_hue_deg": null,
+        "share": 0.2453,
+        "rgb": [
+          216,
+          217,
+          222
+        ],
+        "lab": [
+          86.6,
+          0.58,
+          -2.58
+        ]
+      },
+      {
+        "hex": "#5B79AB",
+        "hue_deg": 217.5,
+        "hue_from_deg": 205.5,
+        "hue_to_deg": 229.5,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 42.6,
+        "lightness_to": 58.6,
+        "lab_hue_deg": 275.6,
+        "share": 0.1444,
+        "rgb": [
+          91,
+          121,
+          171
+        ],
+        "lab": [
+          50.62,
+          2.92,
+          -29.84
+        ]
+      }
+    ],
+    "status": "ok",
+    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/sneg-lak-kraska-i-kley-dlya-cvetov/%D0%B1%D0%BB%D0%B8%D1%81%D0%BA-%D0%BB%D0%B0%D0%BA-%D0%B4%D0%BB%D1%8F-%D0%B6%D0%B8%D0%B2%D0%B8%D1%85-%D0%BA%D0%B2%D1%96%D1%82%D1%96%D0%B2-200-%D0%BC%D0%BB-perfect-detail.html",
+    "title_uk": null
   },
   {
     "title": "Блеск ( лак ) для живых цветов 750 мл * Perfect",
@@ -36805,64 +36886,6 @@
     "title_uk": "Папір обгортковий білий крафт газета 70см/~7,8м"
   },
   {
-    "title": "Бумага упаковочная белый крафт новогодний 70см/~7-8м",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B0-%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D0%B1%D0%B5%D0%BB%D1%8B%D0%B9-%D0%BA%D1%80%D0%B0%D1%84%D1%82-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B9-70%D1%81%D0%BC-7-8%D0%BC-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20251203_153023%20copy_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#B5A071",
-        "hue_deg": 41.5,
-        "hue_from_deg": 29.5,
-        "hue_to_deg": 53.5,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 58.7,
-        "lightness_to": 74.7,
-        "lab_hue_deg": 88.4,
-        "share": 0.6068,
-        "rgb": [
-          181,
-          160,
-          113
-        ],
-        "lab": [
-          66.66,
-          0.79,
-          27.58
-        ]
-      },
-      {
-        "hex": "#5E6F95",
-        "hue_deg": 221.5,
-        "hue_from_deg": 209.5,
-        "hue_to_deg": 233.5,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 38.9,
-        "lightness_to": 54.9,
-        "lab_hue_deg": 278.1,
-        "share": 0.3932,
-        "rgb": [
-          94,
-          111,
-          149
-        ],
-        "lab": [
-          46.89,
-          3.21,
-          -22.59
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%BF%D0%B0%D0%BF%D1%96%D1%80-%D0%BF%D0%B0%D0%BA%D1%83%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9-%D0%B1%D1%96%D0%BB%D0%B8%D0%B9-%D0%BA%D1%80%D0%B0%D1%84%D1%82-%D0%BD%D0%BE%D0%B2%D0%BE%D1%80%D1%96%D1%87%D0%BD%D0%B8%D0%B9-70%D1%81%D0%BC-7-8%D0%BC-detail.html",
-    "title_uk": "Папір пакувальний білий крафт новорічний 70см/~7-8м"
-  },
-  {
     "title": "Бумага упаковочная белый крафт с надписью 70см/~7,8м",
     "sku": "",
     "product_url": "https://decor-opt.com.ua/novinki/%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B0-%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D0%B1%D0%B5%D0%BB%D1%8B%D0%B9-%D0%BA%D1%80%D0%B0%D1%84%D1%82-%D1%81-%D0%BD%D0%B0%D0%B4%D0%BF%D0%B8%D1%81%D1%8C%D1%8E-70%D1%81%D0%BC-7,8%D0%BC-detail.html",
@@ -37423,7 +37446,7 @@
     "title": "Бумага упаковочная Звездочки 65см/~7-8м",
     "sku": "",
     "product_url": "https://decor-opt.com.ua/novinki/%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B0-%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%BE%D1%87%D0%BA%D0%B8-65%D1%81%D0%BC-7-8%D0%BC-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20251209_130414%20copy_600x0.jpg",
+    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20251209_130414%20copy3_600x0.jpg",
     "photo_index": 1,
     "colors": [
       {
@@ -37434,71 +37457,71 @@
         "hue_wraps_zero": true,
         "delta_e_likely": 10.0,
         "delta_e_review": 15.0,
-        "lightness_from": 39.6,
-        "lightness_to": 55.6,
-        "lab_hue_deg": 39.0,
-        "share": 0.6118,
+        "lightness_from": 39.7,
+        "lightness_to": 55.7,
+        "lab_hue_deg": 39.1,
+        "share": 0.6349,
         "rgb": [
           175,
           88,
           69
         ],
         "lab": [
-          47.63,
-          33.48,
-          27.14
+          47.73,
+          33.55,
+          27.28
         ]
       },
       {
-        "hex": "#3A4365",
-        "hue_deg": 227.4,
-        "hue_from_deg": 215.4,
-        "hue_to_deg": 239.4,
+        "hex": "#384164",
+        "hue_deg": 227.7,
+        "hue_from_deg": 215.7,
+        "hue_to_deg": 239.7,
         "hue_wraps_zero": false,
         "delta_e_likely": 10.0,
         "delta_e_review": 15.0,
-        "lightness_from": 20.9,
-        "lightness_to": 36.9,
-        "lab_hue_deg": 286.2,
-        "share": 0.2093,
+        "lightness_from": 20.3,
+        "lightness_to": 36.3,
+        "lab_hue_deg": 286.4,
+        "share": 0.1966,
         "rgb": [
-          58,
-          67,
-          101
+          56,
+          65,
+          100
         ],
         "lab": [
-          28.87,
-          6.24,
-          -21.42
+          28.3,
+          6.32,
+          -21.44
         ]
       },
       {
-        "hex": "#392C41",
-        "hue_deg": 277.1,
-        "hue_from_deg": 265.1,
-        "hue_to_deg": 289.1,
+        "hex": "#372B40",
+        "hue_deg": 274.3,
+        "hue_from_deg": 262.3,
+        "hue_to_deg": 286.3,
         "hue_wraps_zero": false,
         "delta_e_likely": 10.0,
         "delta_e_review": 15.0,
-        "lightness_from": 12.3,
-        "lightness_to": 28.3,
-        "lab_hue_deg": 314.3,
-        "share": 0.1789,
+        "lightness_from": 11.7,
+        "lightness_to": 27.7,
+        "lab_hue_deg": 313.6,
+        "share": 0.1685,
         "rgb": [
-          57,
-          44,
-          65
+          55,
+          43,
+          64
         ],
         "lab": [
-          20.28,
-          10.45,
-          -10.71
+          19.73,
+          10.58,
+          -11.1
         ]
       }
     ],
     "status": "ok",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%BF%D0%B0%D0%BF%D1%96%D1%80-%D0%BF%D0%B0%D0%BA%D1%83%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9-%D0%B7%D1%96%D1%80%D0%BE%D1%87%D0%BA%D0%B8-65%D1%81%D0%BC-7-8%D0%BC-detail.html",
-    "title_uk": "Папір пакувальний Зірочки 65см/~7-8м"
+    "title_uk": null
   },
   {
     "title": "Бумага упаковочная крафт газета 70см/~7-8м",
@@ -37632,36 +37655,36 @@
     "title": "Бумага упаковочная Новогодняя 65см/~7-8м",
     "sku": "",
     "product_url": "https://decor-opt.com.ua/novinki/%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B0-%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D0%BA%D1%80%D0%B0%D1%84%D1%82-%D0%B3%D0%B0%D0%B7%D0%B5%D1%82%D0%B0-70%D1%81%D0%BC-7-8%D0%BC-17945-19025-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20251203_152626%20copy_600x0.jpg",
+    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20251203_152626%20copy6_600x0.jpg",
     "photo_index": 1,
     "colors": [
       {
-        "hex": "#CB5031",
-        "hue_deg": 12.1,
-        "hue_from_deg": 0.1,
-        "hue_to_deg": 24.1,
+        "hex": "#CF5735",
+        "hue_deg": 13.2,
+        "hue_from_deg": 1.2,
+        "hue_to_deg": 25.2,
         "hue_wraps_zero": false,
         "delta_e_likely": 10.0,
         "delta_e_review": 15.0,
-        "lightness_from": 42.2,
-        "lightness_to": 58.2,
-        "lab_hue_deg": 42.0,
+        "lightness_from": 44.2,
+        "lightness_to": 60.2,
+        "lab_hue_deg": 43.1,
         "share": 1.0,
         "rgb": [
-          203,
-          80,
-          49
+          207,
+          87,
+          53
         ],
         "lab": [
-          50.19,
-          47.22,
-          42.5
+          52.2,
+          45.95,
+          42.92
         ]
       }
     ],
     "status": "ok",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%BF%D0%B0%D0%BF%D1%96%D1%80-%D0%BE%D0%B1%D0%B3%D0%BE%D1%80%D1%82%D0%BA%D0%BE%D0%B2%D0%B8%D0%B9-%D0%BA%D1%80%D0%B0%D1%84%D1%82-%D0%B3%D0%B0%D0%B7%D0%B5%D1%82%D0%B0-70%D1%81%D0%BC-10%D0%BC-17945-19025-detail.html",
-    "title_uk": "Папір пакувальний Новорічний 65см/~7-8м"
+    "title_uk": null
   },
   {
     "title": "Бумага упаковочная Париж и письмо 70см",
@@ -37725,36 +37748,82 @@
     "title": "Бумага упаковочная Подарки 65см/~7-8м",
     "sku": "",
     "product_url": "https://decor-opt.com.ua/novinki/%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B0-%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D0%BA%D1%80%D0%B0%D1%84%D1%82-%D0%B3%D0%B0%D0%B7%D0%B5%D1%82%D0%B0-70%D1%81%D0%BC-7-8%D0%BC-17945-19025-19026-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20251203_152827%20copy_600x0.jpg",
+    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20261125_142233%20copy_600x0.jpg",
     "photo_index": 1,
     "colors": [
       {
-        "hex": "#E64A6E",
-        "hue_deg": 346.2,
-        "hue_from_deg": 334.2,
-        "hue_to_deg": 358.2,
+        "hex": "#B7473A",
+        "hue_deg": 6.2,
+        "hue_from_deg": 354.2,
+        "hue_to_deg": 18.2,
+        "hue_wraps_zero": true,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 37.4,
+        "lightness_to": 53.4,
+        "lab_hue_deg": 34.9,
+        "share": 0.5291,
+        "rgb": [
+          183,
+          71,
+          58
+        ],
+        "lab": [
+          45.4,
+          44.7,
+          31.17
+        ]
+      },
+      {
+        "hex": "#262625",
+        "hue_deg": null,
+        "hue_from_deg": null,
+        "hue_to_deg": null,
         "hue_wraps_zero": false,
         "delta_e_likely": 10.0,
         "delta_e_review": 15.0,
-        "lightness_from": 46.9,
-        "lightness_to": 62.9,
-        "lab_hue_deg": 12.8,
-        "share": 1.0,
+        "lightness_from": 7.1,
+        "lightness_to": 23.1,
+        "lab_hue_deg": null,
+        "share": 0.2966,
         "rgb": [
-          230,
-          74,
-          110
+          38,
+          38,
+          37
         ],
         "lab": [
-          54.92,
-          62.49,
-          14.21
+          15.13,
+          0.0,
+          0.65
+        ]
+      },
+      {
+        "hex": "#C96371",
+        "hue_deg": 351.8,
+        "hue_from_deg": 339.8,
+        "hue_to_deg": 3.8,
+        "hue_wraps_zero": true,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 46.5,
+        "lightness_to": 62.5,
+        "lab_hue_deg": 14.9,
+        "share": 0.1743,
+        "rgb": [
+          201,
+          99,
+          113
+        ],
+        "lab": [
+          54.51,
+          41.9,
+          11.15
         ]
       }
     ],
     "status": "ok",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D0%B0%D1%8F-%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0/%D0%BF%D0%B0%D0%BF%D1%96%D1%80-%D0%BF%D0%B0%D0%BA%D1%83%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D1%83%D0%BD%D0%BA%D0%B8-65%D1%81%D0%BC-7-8%D0%BC-detail.html",
-    "title_uk": "Папір пакувальний Подарунки 65см/~7-8м"
+    "title_uk": null
   },
   {
     "title": "Бумага упаковочная с горохом 70см/~7-8м",
@@ -40143,7 +40212,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/busy-polovinki-glazki-nosiki-akrilovye-tsvety/%D1%86%D0%B5%D0%BB%D1%8B%D0%B5-%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B/%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B-500%D0%B3%D1%80/%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B-%D1%81-%D0%BF%D1%83%D0%BF%D1%8B%D1%80%D1%8B%D1%88%D0%BA%D0%B0%D0%BC%D0%B8-%D0%B0%D1%81%D1%81%D0%BE%D1%80%D1%82%D0%B8-10%D0%BC%D0%BC-500-%D0%B3%D1%80-8465-detail.html",
-    "title_uk": "Намистини пухирчасті в асортименті 10мм 500 гр"
+    "title_uk": null
   },
   {
     "title": "Бусины с пупырышками ассорти 12мм 500 гр",
@@ -40154,7 +40223,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/busy-polovinki-glazki-nosiki-akrilovye-tsvety/%D1%86%D0%B5%D0%BB%D1%8B%D0%B5-%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B/%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B-500%D0%B3%D1%80/%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B-%D1%81-%D0%BF%D1%83%D0%BF%D1%8B%D1%80%D1%8B%D1%88%D0%BA%D0%B0%D0%BC%D0%B8-%D0%B0%D1%81%D1%81%D0%BE%D1%80%D1%82%D0%B8-12%D0%BC%D0%BC-500-%D0%B3%D1%80-detail.html",
-    "title_uk": "Намистини від пухирців в асортименті 12мм 500 гр"
+    "title_uk": null
   },
   {
     "title": "Бусины с пупырышками ассорти 14мм 500 гр",
@@ -40165,7 +40234,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/busy-polovinki-glazki-nosiki-akrilovye-tsvety/%D1%86%D0%B5%D0%BB%D1%8B%D0%B5-%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B/%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B-500%D0%B3%D1%80/%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B-%D1%81-%D0%BF%D1%83%D0%BF%D1%8B%D1%80%D1%8B%D1%88%D0%BA%D0%B0%D0%BC%D0%B8-%D0%B0%D1%81%D1%81%D0%BE%D1%80%D1%82%D0%B8-14%D0%BC%D0%BC-500-%D0%B3%D1%80-8465-detail.html",
-    "title_uk": "Намистини від пухирців в асортименті 14мм 500 гр"
+    "title_uk": null
   },
   {
     "title": "Бусины с пупырышками белые 30мм 500 гр",
@@ -48062,7 +48131,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/busy-polovinki-glazki-nosiki-akrilovye-tsvety/%D1%86%D0%B5%D0%BB%D1%8B%D0%B5-%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B/%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B-500%D0%B3%D1%80/%D0%BA%D1%80%D1%83%D0%B3%D0%BB%D1%96-%D0%BD%D0%B0%D0%BC%D0%B8%D1%81%D1%82%D0%B8%D0%BD%D0%B8-%D0%B1%D0%B8%D1%82%D0%B5-%D1%81%D0%BA%D0%BB%D0%BE-%D0%B0%D1%81%D0%BE%D1%80%D1%82%D1%96-10%D0%BC%D0%BC-500%D0%B3%D1%80-detail.html",
-    "title_uk": "Круглі намистини бите скло асорті 10мм/500гр"
+    "title_uk": null
   },
   {
     "title": "Бусы круглые битое стекло ассорти 8мм/500гр",
@@ -48073,7 +48142,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/busy-polovinki-glazki-nosiki-akrilovye-tsvety/%D1%86%D0%B5%D0%BB%D1%8B%D0%B5-%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B/%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B-500%D0%B3%D1%80/%D0%BA%D1%80%D1%83%D0%B3%D0%BB%D1%96-%D0%BD%D0%B0%D0%BC%D0%B8%D1%81%D1%82%D0%B8%D0%BD%D0%B8,-%D0%B1%D0%B8%D1%82%D0%B5-%D1%81%D0%BA%D0%BB%D0%BE-%D0%B0%D1%81%D0%BE%D1%80%D1%82%D1%96-8%D0%BC%D0%BC-500%D0%B3%D1%80-detail.html",
-    "title_uk": "Круглі намистини, бите скло асорті 8мм/500гр"
+    "title_uk": null
   },
   {
     "title": "Бусы круглые граненные 8мм/500гр С05008",
@@ -48316,7 +48385,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/busy-polovinki-glazki-nosiki-akrilovye-tsvety/%D1%86%D0%B5%D0%BB%D1%8B%D0%B5-%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B/%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B-500%D0%B3%D1%80/busy-8-mm-prozrachnye-0-5-kg-3155-14861-15323-15510-detail.html",
-    "title_uk": "Круглі прозорі намистини в асортименті AB 6мм/500гр"
+    "title_uk": null
   },
   {
     "title": "Бусы круглые прозрачные голубые люминесцентные 8мм/500гр (самосветящиеся)",
@@ -52294,7 +52363,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/busy-polovinki-glazki-nosiki-akrilovye-tsvety/%D1%86%D0%B5%D0%BB%D1%8B%D0%B5-%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B/%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B-500%D0%B3%D1%80/busy-8-mm-prozrachnye-0-5-kg-3155-14861-15323-15512-detail.html",
-    "title_uk": "Прозорий бісер в асортименті AB 10мм/500гр"
+    "title_uk": null
   },
   {
     "title": "Бусы прозрачные Куб АВ 10мм/500гр С05110",
@@ -55236,76 +55305,6 @@
     "status": "ok",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/busy-polovinki-glazki-nosiki-akrilovye-tsvety/%D1%86%D0%B5%D0%BB%D1%8B%D0%B5-%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B/%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D0%B0-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D1%83%D1%88%D0%BA%D0%B5/%D0%BD%D0%B0%D0%BC%D0%B8%D1%81%D1%82%D0%BE-%D0%B3%D1%96%D1%80%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8-%D0%BD%D0%B0-%D0%BA%D0%BE%D1%82%D1%83%D1%88%D1%86%D1%96-14%D0%BC%D0%BC-4%D0%BC-%D1%8109714-detail.html",
     "title_uk": "Намисто-гірлянди на котушці 14мм/4м С09714"
-  },
-  {
-    "title": "Бусы-гирлянды на котушке 8мм/15м С09708",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/%D0%BA-%D1%81%D0%B2%D0%B0%D0%B4%D0%B5%D0%B1%D0%BD%D0%BE%D0%BC%D1%83-%D1%83%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D1%8E/%D0%B1%D1%83%D1%81%D1%8B-%D0%B3%D0%B8%D1%80%D0%BB%D1%8F%D0%BD%D0%B4%D1%8B-%D0%BD%D0%B0-%D0%BA%D0%BE%D1%82%D1%83%D1%88%D0%BA%D0%B5-8%D0%BC%D0%BC-15%D0%BC-%D1%8109708-1-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20260731_112714%20copy_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#F1EFEA",
-        "hue_deg": null,
-        "hue_from_deg": null,
-        "hue_to_deg": null,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 86.4,
-        "lightness_to": 100.0,
-        "lab_hue_deg": null,
-        "share": 1.0,
-        "rgb": [
-          241,
-          239,
-          234
-        ],
-        "lab": [
-          94.42,
-          -0.02,
-          2.78
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BA-%D1%81%D0%B2%D0%B0%D0%B4%D0%B5%D0%B1%D0%BD%D0%BE%D0%BC%D1%83-%D1%83%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D1%8E/%D0%BD%D0%B0%D0%BC%D0%B8%D1%81%D1%82%D0%BE-%D0%B3%D1%96%D1%80%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8-%D0%BD%D0%B0-%D0%BA%D0%BE%D1%82%D1%83%D1%88%D1%86%D1%96-8%D0%BC%D0%BC-15%D0%BC-%D1%8109708-detail.html",
-    "title_uk": "Намисто-гірлянди на котушці 8мм/15м С09708"
-  },
-  {
-    "title": "Бусы-гирлянды на котушке 8мм/15м С09708",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/busy-polovinki-glazki-nosiki-akrilovye-tsvety/%D1%86%D0%B5%D0%BB%D1%8B%D0%B5-%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B/%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D0%B0-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D1%83%D1%88%D0%BA%D0%B5/%D0%B1%D1%83%D1%81%D1%8B-%D0%B3%D0%B8%D1%80%D0%BB%D1%8F%D0%BD%D0%B4%D1%8B-%D0%BD%D0%B0-%D0%BA%D0%BE%D1%82%D1%83%D1%88%D0%BA%D0%B5-8%D0%BC%D0%BC-15%D0%BC-%D1%8109708-1-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20260731_112714%20copy_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#F1EFEA",
-        "hue_deg": null,
-        "hue_from_deg": null,
-        "hue_to_deg": null,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 86.4,
-        "lightness_to": 100.0,
-        "lab_hue_deg": null,
-        "share": 1.0,
-        "rgb": [
-          241,
-          239,
-          234
-        ],
-        "lab": [
-          94.42,
-          -0.02,
-          2.78
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/busy-polovinki-glazki-nosiki-akrilovye-tsvety/%D1%86%D0%B5%D0%BB%D1%8B%D0%B5-%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D1%8B/%D0%B1%D1%83%D1%81%D0%B8%D0%BD%D0%B0-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D1%83%D1%88%D0%BA%D0%B5/%D0%BD%D0%B0%D0%BC%D0%B8%D1%81%D1%82%D0%BE-%D0%B3%D1%96%D1%80%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8-%D0%BD%D0%B0-%D0%BA%D0%BE%D1%82%D1%83%D1%88%D1%86%D1%96-8%D0%BC%D0%BC-15%D0%BC-%D1%8109708-detail.html",
-    "title_uk": "Намисто-гірлянди на котушці 8мм/15м С09708"
   },
   {
     "title": "Бусы-подвески сердечки с камешками 1,2см/5ярд",
@@ -62060,41 +62059,6 @@
     "status": "ok",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/iskusstvennye-tsvety/tsvetochnye-vetki/%D0%B3%D1%96%D0%BB%D0%BA%D0%B0-%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BC%D0%B0%D0%BA%D1%83-3-%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%B8-6-7%D1%81%D0%BC-60%D1%81%D0%BC-detail.html",
     "title_uk": "Гілка червоного маку 3 голови 6-7см/60см"
-  },
-  {
-    "title": "Ветка красных маков из гелевой ткани 66см арт.168575",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/iskusstvennye-tsvety/tsvetochnye-vetki/%D0%B2%D0%B5%D1%82%D0%BA%D0%B0-%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D1%85-%D0%BC%D0%B0%D0%BA%D0%BE%D0%B2-%D0%B8%D0%B7-%D0%B3%D0%B5%D0%BB%D0%B5%D0%B2%D0%BE%D0%B9-%D1%82%D0%BA%D0%B0%D0%BD%D0%B8-66%D1%81%D0%BC-%D0%B0%D1%80%D1%82-168575-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20250918_171632%20copy_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#CF2032",
-        "hue_deg": 353.8,
-        "hue_from_deg": 341.8,
-        "hue_to_deg": 5.8,
-        "hue_wraps_zero": true,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 36.9,
-        "lightness_to": 52.9,
-        "lab_hue_deg": 29.3,
-        "share": 1.0,
-        "rgb": [
-          207,
-          32,
-          50
-        ],
-        "lab": [
-          44.94,
-          64.98,
-          36.4
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/iskusstvennye-tsvety/tsvetochnye-vetki/%D0%B3%D1%96%D0%BB%D0%BA%D0%B0-%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D1%85-%D0%B3%D0%B5%D0%BB%D0%B5%D0%B2%D0%B8%D1%85-%D0%BC%D0%B0%D0%BA%D1%96%D0%B2-66%D1%81%D0%BC-%D0%B0%D1%80%D1%82-168575-detail.html",
-    "title_uk": "Гілка червоних гелевих маків 66см арт.168575"
   },
   {
     "title": "Ветка кремово-персиковой гортензии 60см С30714",
@@ -76283,7 +76247,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/lenty/atlasnye/atlasnaya-0-6-sm/vybirajte-po-nomeru-assortiment-atlasnykh-lent-0-6-sm-36yard-detail.html",
-    "title_uk": "Обирайте за номером! Асортимент атласних стрічок 0,6см 36ярдів"
+    "title_uk": null
   },
   {
     "title": "Выбирайте по номеру! Ассортимент атласных лент 0,9 см 36ярд",
@@ -76294,7 +76258,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/lenty/atlasnye/atlasnaya-0-9-sm/vybirajte-po-nomeru-assortiment-atlasnykh-lent-0-9-sm-36yard-detail.html",
-    "title_uk": "Обирайте за номером! Асортимент атласних стрічок 0,9см 36ярдів"
+    "title_uk": null
   },
   {
     "title": "Выбирайте по номеру! Ассортимент атласных лент 2,00 см 36ярд",
@@ -76305,7 +76269,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/lenty/atlasnye/atlasnaya-2-sm/vybirajte-po-nomeru-assortiment-atlasnykh-lent-2-00-sm-36yard-detail.html",
-    "title_uk": "Обирайте за номером! Асортимент атласних стрічок 2,00 см 36 ярдів"
+    "title_uk": null
   },
   {
     "title": "Выбирайте по номеру! Ассортимент атласных лент 2,50 см 36ярд",
@@ -76316,7 +76280,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/lenty/atlasnye/atlasnaya-2-5-sm/vybirajte-po-nomeru-assortiment-atlasnykh-lent-2-50-sm-36yard-detail.html",
-    "title_uk": "Обирайте за номером! Асортимент атласних стрічок 2,50 см 36 ярдів"
+    "title_uk": null
   },
   {
     "title": "Вязаная декоративная шапочка 3,5см",
@@ -77535,6 +77499,87 @@
     "status": "ok",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BA-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%BC-%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC/zimnij-dekor/%D0%B3%D1%96%D1%80%D0%BB%D1%8F%D0%BD%D0%B4%D0%B0-%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%85-%D0%BE%D0%BA%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D0%B2%D0%B8%D1%85-%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%BC%D0%B0%D1%81%D0%BE%D0%B2%D0%B8%D1%85-%D0%BA%D1%83%D0%BB%D1%8C-6,8,10%D1%81%D0%BC-1,8%D0%BC-%D1%8130855-detail.html",
     "title_uk": "Гірлянда зелених оксамитових пластмасових куль 6,8,10см/1,8м С30855"
+  },
+  {
+    "title": "Гирлянда из оазиса 10м/Ø5х12см",
+    "sku": "",
+    "product_url": "https://decor-opt.com.ua/novinki/oazis/%D0%B3%D0%B8%D1%80%D0%BB%D1%8F%D0%BD%D0%B4%D0%B0-%D0%B8%D0%B7-%D0%BE%D0%B0%D0%B7%D0%B8%D1%81%D0%B0-10%D0%BC-%C3%B85%D1%8512%D1%81%D0%BC-4842-18211-detail.html",
+    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/%D0%98%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20007%20copy996_600x0.jpg",
+    "photo_index": 1,
+    "colors": [
+      {
+        "hex": "#24442A",
+        "hue_deg": 131.2,
+        "hue_from_deg": 119.2,
+        "hue_to_deg": 143.2,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 17.8,
+        "lightness_to": 33.8,
+        "lab_hue_deg": 146.8,
+        "share": 0.6202,
+        "rgb": [
+          36,
+          68,
+          42
+        ],
+        "lab": [
+          25.84,
+          -18.24,
+          11.93
+        ]
+      },
+      {
+        "hex": "#153B33",
+        "hue_deg": 167.4,
+        "hue_from_deg": 155.4,
+        "hue_to_deg": 179.4,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 14.0,
+        "lightness_to": 30.0,
+        "lab_hue_deg": 177.1,
+        "share": 0.2426,
+        "rgb": [
+          21,
+          59,
+          51
+        ],
+        "lab": [
+          22.03,
+          -15.88,
+          0.8
+        ]
+      },
+      {
+        "hex": "#0B160E",
+        "hue_deg": 136.4,
+        "hue_from_deg": 124.4,
+        "hue_to_deg": 148.4,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 0.0,
+        "lightness_to": 14.3,
+        "lab_hue_deg": 150.9,
+        "share": 0.1372,
+        "rgb": [
+          11,
+          22,
+          14
+        ],
+        "lab": [
+          6.25,
+          -5.74,
+          3.19
+        ]
+      }
+    ],
+    "status": "ok",
+    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/oazis/%D0%B3%D1%96%D1%80%D0%BB%D1%8F%D0%BD%D0%B4%D0%B0-%D0%BE%D0%B0%D0%B7%D0%B8%D1%81-10%D0%BC-%C3%B85%D1%8512%D1%81%D0%BC-18211-detail.html",
+    "title_uk": null
   },
   {
     "title": "Гирлянда красных бархатных пластмассовых шаров 3,4,5,6см/1,9м С30846",
@@ -109076,7 +109121,7 @@
     "colors": [],
     "status": "review: no non-gray product pixels",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/biser-kitajskij/%D0%B4%D0%BB%D1%8F-%D0%B1%D0%B8%D1%81%D0%B5%D1%80%D0%BE%D0%BF%D0%BB%D0%B5%D1%82%D0%B5%D0%BD%D0%B8%D1%8F/%D0%B8%D0%B3%D0%BB%D0%B0-%D0%B4%D0%BB%D1%8F-%D1%80%D1%83%D0%BA%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F-10%D1%81%D0%BC-0,5%D0%BC%D0%BC-1-%D1%88%D1%82-12765-15642-15644-detail.html",
-    "title_uk": "Голка для рукоділля 10см/1,6мм 1 шт"
+    "title_uk": null
   },
   {
     "title": "Игла для рукоделия 10см/1,6мм 1 шт",
@@ -109087,7 +109132,7 @@
     "colors": [],
     "status": "review: no non-gray product pixels",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/biser-kitajskij/%D0%B8%D0%B3%D0%BB%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%BE%D0%BB%D0%BE%D1%81,-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D1%8B/%D0%B8%D0%B3%D0%BB%D0%B0-%D0%B4%D0%BB%D1%8F-%D1%80%D1%83%D0%BA%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F-10%D1%81%D0%BC-0,5%D0%BC%D0%BC-1-%D1%88%D1%82-12765-15642-15644-detail.html",
-    "title_uk": "Голка для рукоділля 10см/1,6мм 1 шт"
+    "title_uk": null
   },
   {
     "title": "Игла для рукоделия 12,5см/1,6мм 1 шт",
@@ -109992,7 +110037,7 @@
     "colors": [],
     "status": "review: no non-gray product pixels",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/biser-kitajskij/%D0%B8%D0%B3%D0%BB%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%BE%D0%BB%D0%BE%D1%81,-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D1%8B/%D0%B8%D0%B3%D0%BB%D0%B0-%D0%B4%D0%BB%D1%8F-%D1%80%D1%83%D0%BA%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F-18%D1%81%D0%BC-1,2%D0%BC%D0%BC-1-%D1%88%D1%82-12766-12767-detail.html",
-    "title_uk": "Голка для рукоділля 18см/1,2мм 1 шт"
+    "title_uk": null
   },
   {
     "title": "Игла для рукоделия 23см/0,8мм 1 шт",
@@ -110003,7 +110048,7 @@
     "colors": [],
     "status": "review: no non-gray product pixels",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/biser-kitajskij/%D0%B8%D0%B3%D0%BB%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%BE%D0%BB%D0%BE%D1%81,-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D1%8B/%D0%B8%D0%B3%D0%BB%D0%B0-%D0%B4%D0%BB%D1%8F-%D1%80%D1%83%D0%BA%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F-23%D1%81%D0%BC-0,9%D0%BC%D0%BC-1-%D1%88%D1%82-13310-13313-detail.html",
-    "title_uk": "Голка для рукоділля 23см/0,9мм 1 шт"
+    "title_uk": null
   },
   {
     "title": "Игла для рукоделия 23см/0,9мм 1 шт",
@@ -110014,7 +110059,7 @@
     "colors": [],
     "status": "review: no non-gray product pixels",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/biser-kitajskij/%D0%B8%D0%B3%D0%BB%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%BE%D0%BB%D0%BE%D1%81,-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D1%8B/%D0%B8%D0%B3%D0%BB%D0%B0-%D0%B4%D0%BB%D1%8F-%D1%80%D1%83%D0%BA%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F-23%D1%81%D0%BC-0,9%D0%BC%D0%BC-1-%D1%88%D1%82-13310-detail.html",
-    "title_uk": "Голка для рукоділля 23см/0,9мм 1 шт"
+    "title_uk": null
   },
   {
     "title": "Игла для рукоделия 23см/1,2мм 1 шт",
@@ -110025,7 +110070,7 @@
     "colors": [],
     "status": "review: no non-gray product pixels",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/biser-kitajskij/%D0%B8%D0%B3%D0%BB%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%BE%D0%BB%D0%BE%D1%81,-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D1%8B/%D0%B8%D0%B3%D0%BB%D0%B0-%D0%B4%D0%BB%D1%8F-%D1%80%D1%83%D0%BA%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F-23%D1%81%D0%BC-1,2%D0%BC%D0%BC-1-%D1%88%D1%82-detail.html",
-    "title_uk": "Голка для рукоділля 23см/1,2мм 1 шт"
+    "title_uk": null
   },
   {
     "title": "Игла для рукоделия 4,5см/0,75мм /30-32 шт",
@@ -110616,7 +110661,7 @@
     "colors": [],
     "status": "review: no non-gray product pixels",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/biser-kitajskij/%D0%B8%D0%B3%D0%BB%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%BE%D0%BB%D0%BE%D1%81,-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D1%8B/%D0%B8%D0%B3%D0%BB%D0%B0-%D0%B4%D0%BB%D1%8F-%D1%80%D1%83%D0%BA%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F-9,0%D1%81%D0%BC-1,2%D0%BC%D0%BC-1-%D1%88%D1%82-detail.html",
-    "title_uk": "Голка для рукоділля 9,0см/1,14мм 1 шт"
+    "title_uk": null
   },
   {
     "title": "Игла для фетра 6 см/1,25 мм",
@@ -113555,87 +113600,6 @@
     "status": "ok",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%BF%D0%BB%D0%B5%D0%BD%D0%BA%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%BE%D0%B2-%D0%B8-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%B2/%D0%BA%D0%B0%D0%BB%D1%8C%D0%BA%D0%B0/%D0%BA%D0%B0%D0%BB%D1%8C%D0%BA%D0%B0-%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0%D1%8F-%D1%80%D1%83%D0%BB%D0%BE%D0%BD%D0%B5-70%D1%81%D0%BC-10%D0%BC-2-detail.html",
     "title_uk": "Рулон матової кальки 70см/8-9м"
-  },
-  {
-    "title": "Калька полуглянцевая однотонная в листах 58х58см/20шт",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%BF%D0%BB%D0%B5%D0%BD%D0%BA%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%BE%D0%B2-%D0%B8-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%B2/%D0%BA%D0%B0%D0%BB%D1%8C%D0%BA%D0%B0/%D0%BA%D0%B0%D0%BB%D1%8C%D0%BA%D0%B0-%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0%D1%8F-%D1%80%D1%83%D0%BB%D0%BE%D0%BD%D0%B5-70%D1%81%D0%BC-10%D0%BC-1-11708-13810-13811-14023-14026-16570-16687-16688-16690-17114-18574-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20250709_150853%20copy_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#F6586A",
-        "hue_deg": 353.2,
-        "hue_from_deg": 341.2,
-        "hue_to_deg": 5.2,
-        "hue_wraps_zero": true,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 51.6,
-        "lightness_to": 67.6,
-        "lab_hue_deg": 21.0,
-        "share": 0.4127,
-        "rgb": [
-          246,
-          88,
-          106
-        ],
-        "lab": [
-          59.62,
-          61.55,
-          23.59
-        ]
-      },
-      {
-        "hex": "#F4448C",
-        "hue_deg": 335.5,
-        "hue_from_deg": 323.5,
-        "hue_to_deg": 347.5,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 49.3,
-        "lightness_to": 65.3,
-        "lab_hue_deg": 0.0,
-        "share": 0.3247,
-        "rgb": [
-          244,
-          68,
-          140
-        ],
-        "lab": [
-          57.33,
-          71.06,
-          0.03
-        ]
-      },
-      {
-        "hex": "#201B1B",
-        "hue_deg": null,
-        "hue_from_deg": null,
-        "hue_to_deg": null,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 2.3,
-        "lightness_to": 18.3,
-        "lab_hue_deg": null,
-        "share": 0.2626,
-        "rgb": [
-          32,
-          27,
-          27
-        ],
-        "lab": [
-          10.25,
-          2.18,
-          1.0
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/%D0%BF%D0%BB%D0%B5%D0%BD%D0%BA%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%BE%D0%B2-%D0%B8-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%B2/%D0%BA%D0%B0%D0%BB%D1%8C%D0%BA%D0%B0/%D0%BA%D0%B0%D0%BB%D1%8C%D0%BA%D0%B0-%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0%D1%8F-%D1%80%D1%83%D0%BB%D0%BE%D0%BD%D0%B5-70%D1%81%D0%BC-10%D0%BC-1-11708-13810-13811-14023-14026-16570-16687-16688-16690-17114-18574-detail.html",
-    "title_uk": "Калька напівглянсова однотонна в листах 58х58см/20шт"
   },
   {
     "title": "Калька с сердечками двухсторонняя в листах 58х58см/20шт 65 мікрон",
@@ -120303,7 +120267,7 @@
     "colors": [],
     "status": "review: no non-gray product pixels",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B,-%D0%BA%D0%BB%D0%B5%D0%B9,-%D0%BA%D0%BB%D0%B5%D0%B5%D0%B2%D0%BE%D0%B9-%D0%BF%D0%B8%D1%81%D1%82%D0%BE%D0%BB%D0%B5%D1%82,-%D1%81%D0%BA%D0%BE%D1%82%D1%87,-%D0%B4%D1%8B%D1%80%D0%BE%D0%BA%D0%BE%D0%BB%D1%8B/kashpo-chashechka-korichnevaya-iz-sizali-11-5-sm-detail.html",
-    "title_uk": "Клей прозр.11-12 мм (1000 г) для силіконового пістолета"
+    "title_uk": null
   },
   {
     "title": "Кленовые листья 10х9см/≈50шт С00710",
@@ -126525,41 +126489,6 @@
     "status": "ok",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/izdeliya-iz-penoplasta/krugi/%D0%BA%D0%BE%D0%BD%D1%83%D1%81-%D0%BF%D1%96%D0%BD%D0%BE%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%BE%D0%B2%D0%B8%D0%B9-h23%D1%81%D0%BC-%C3%B89%D1%81%D0%BC-detail.html",
     "title_uk": "Конус пінопластовий h23см/ø9см"
-  },
-  {
-    "title": "Конус пенопластовый h27см/ø9.5см",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/izdeliya-iz-penoplasta/krugi/%D0%BA%D0%BE%D0%BD%D1%83%D1%81-%D0%BF%D0%B5%D0%BD%D0%BE%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%BE%D0%B2%D1%8B%D0%B9-h27%D1%81%D0%BC-%C3%B89-5%D1%81%D0%BC-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20251001_174131%20copy_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#F1F1EF",
-        "hue_deg": null,
-        "hue_from_deg": null,
-        "hue_to_deg": null,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 87.0,
-        "lightness_to": 100.0,
-        "lab_hue_deg": null,
-        "share": 1.0,
-        "rgb": [
-          241,
-          241,
-          239
-        ],
-        "lab": [
-          95.0,
-          -0.35,
-          0.95
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/izdeliya-iz-penoplasta/krugi/%D0%BA%D0%BE%D0%BD%D1%83%D1%81-%D0%BF%D1%96%D0%BD%D0%BE%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%BE%D0%B2%D0%B8%D0%B9-h27%D1%81%D0%BC-%C3%B89-5%D1%81%D0%BC-detail.html",
-    "title_uk": "Конус пінопластовий h27см/ø9.5см"
   },
   {
     "title": "Концевик для шнура 5х10мм/~100шт",
@@ -133026,7 +132955,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/sneg-lak-kraska-i-kley-dlya-cvetov/%D0%BA%D1%80%D0%B0%D1%81%D0%BA%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%B6%D0%B8%D0%B2%D1%8B%D1%85-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%B2-florist-deco-spray-400%D0%BC%D0%BB-1-11291-15620-detail.html",
-    "title_uk": "Florist Deco Spray 400мл Фарба для свіжих квітів Оновлення асортименту!"
+    "title_uk": null
   },
   {
     "title": "Краска для живых цветов золото, серебро Florist Deco Spray 400мл",
@@ -150082,7 +150011,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/lenty/polipropilen/polipropilen-2-sm/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%B2-%D0%B0%D1%81%D1%81-2%D1%81%D0%BC-50%D1%8F%D1%80%D0%B4-815-detail.html",
-    "title_uk": "Люрексова стрічка в асортименті 2см/50 ярдів (белатекс)"
+    "title_uk": null
   },
   {
     "title": "Лента Koronka золото 2см/50ярд",
@@ -171235,41 +171164,6 @@
     "title_uk": "Атласна стрічка відтінок пудра 5,00 см 36 ярдів арт.84"
   },
   {
-    "title": "Лента атласная оттенок пудровый 2,50 см 36ярд 135",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/lenty/atlasnye/atlasnaya-2-5-sm/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%B0%D1%82%D0%BB%D0%B0%D1%81%D0%BD%D0%B0%D1%8F-%D0%BE%D1%82%D1%82%D0%B5%D0%BD%D0%BE%D0%BA-%D0%BF%D1%83%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9-2,50-%D1%81%D0%BC-36%D1%8F%D1%80%D0%B4-84-18291-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20250730_171142%20copy8_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#CD9A95",
-        "hue_deg": 5.4,
-        "hue_from_deg": 353.4,
-        "hue_to_deg": 17.4,
-        "hue_wraps_zero": true,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 60.2,
-        "lightness_to": 76.2,
-        "lab_hue_deg": 29.7,
-        "share": 1.0,
-        "rgb": [
-          205,
-          154,
-          149
-        ],
-        "lab": [
-          68.21,
-          18.1,
-          10.31
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/lenty/atlasnye/atlasnaya-2-5-sm/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%B0%D1%82%D0%BB%D0%B0%D1%81%D0%BD%D0%B0-%D0%B2%D1%96%D0%B4%D1%82%D1%96%D0%BD%D0%BE%D0%BA-%D0%B1%D0%BB%D1%96%D0%B4%D0%BE-%D1%80%D0%BE%D0%B6%D0%B5%D0%B2%D0%B8%D0%B9-2,50-%D1%81%D0%BC-36%D1%8F%D1%80%D0%B4-61-18290-18291-detail.html",
-    "title_uk": "Стрічка атласна відтінок пудровий 2,50 см 36ярд 135"
-  },
-  {
     "title": "Лента атласная оттенок пудровый 2,50 см 36ярд 84",
     "sku": "",
     "product_url": "https://decor-opt.com.ua/novinki/lenty/atlasnye/atlasnaya-2-5-sm/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%B0%D1%82%D0%BB%D0%B0%D1%81%D0%BD%D0%B0%D1%8F-%D0%BE%D1%82%D1%82%D0%B5%D0%BD%D0%BE%D0%BA-%D0%BF%D1%83%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9-2,50-%D1%81%D0%BC-36%D1%8F%D1%80%D0%B4-84-detail.html",
@@ -179896,6 +179790,41 @@
     "title_uk": "Стрічка оксамитова 1см / 50 ярдів"
   },
   {
+    "title": "Лента атласная с бархатом 1см/ 50ярд 44#",
+    "sku": "",
+    "product_url": "https://decor-opt.com.ua/novinki/lenty/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%B1%D0%B0%D1%80%D1%85%D0%B0%D1%82%D0%BD%D0%B0%D1%8F/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%B1%D0%B0%D1%80%D1%85%D0%B0%D1%82%D0%BD%D0%B0%D1%8F-0,6-1,0-1,5%D1%81%D0%BC/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%B0%D1%82%D0%BB%D0%B0%D1%81%D0%BD%D0%B0%D1%8F-%D1%81-%D0%B1%D0%B0%D1%80%D1%85%D0%B0%D1%82%D0%BE%D0%BC-2-5%D1%81%D0%BC-50%D1%8F%D1%80%D0%B4-13617-15745-16084-detail.html",
+    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20260826_132953%20copy_600x0.jpg",
+    "photo_index": 1,
+    "colors": [
+      {
+        "hex": "#E4D581",
+        "hue_deg": 50.9,
+        "hue_from_deg": 38.9,
+        "hue_to_deg": 62.9,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 76.8,
+        "lightness_to": 92.8,
+        "lab_hue_deg": 98.4,
+        "share": 1.0,
+        "rgb": [
+          228,
+          213,
+          129
+        ],
+        "lab": [
+          84.75,
+          -6.39,
+          43.13
+        ]
+      }
+    ],
+    "status": "ok",
+    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/lenty/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%BE%D0%BA%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D0%B2%D0%B0/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%BE%D0%BA%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D0%B2%D0%B0-1%D1%81%D0%BC-1,5%D1%81%D0%BC/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%BE%D0%BA%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D0%B2%D0%B0-%D1%84%D1%96%D0%BE%D0%BB%D0%B5%D1%82%D0%BE%D0%B2%D0%B0-1%D1%81%D0%BC-50%D1%8F%D1%80%D0%B4%D1%96%D0%B2-44-detail.html",
+    "title_uk": "Стрічка оксамитова фіолетова 1см/ 50ярдів 44#"
+  },
+  {
     "title": "Лента атласная с бархатом 2.5см/ 50ярд",
     "sku": "",
     "product_url": "https://decor-opt.com.ua/novinki/lenty/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%B1%D0%B0%D1%80%D1%85%D0%B0%D1%82%D0%BD%D0%B0%D1%8F/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%B1%D0%B0%D1%80%D1%85%D0%B0%D1%82%D0%BD%D0%B0%D1%8F-2,5%D1%81%D0%BC/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%B0%D1%82%D0%BB%D0%B0%D1%81%D0%BD%D0%B0%D1%8F-%D1%81-%D0%B1%D0%B0%D1%80%D1%85%D0%B0%D1%82%D0%BE%D0%BC-2-5%D1%81%D0%BC-50%D1%8F%D1%80%D0%B4-13615-13619-detail.html",
@@ -182123,41 +182052,6 @@
     "status": "ok",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/lenty/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%BE%D0%BA%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D0%B2%D0%B0/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%BE%D0%BA%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D0%B2%D0%B0-2,5%D1%81%D0%BC/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%B0%D1%82%D0%BB%D0%B0%D1%81%D0%BD%D0%B0%D1%8F-%D1%81-%D0%B1%D0%B0%D1%80%D1%85%D0%B0%D1%82%D0%BE%D0%BC-%D1%81%D0%B8%D1%80%D0%B5%D0%BD%D0%B5%D0%B2%D0%B0%D1%8F-2-5%D1%81%D0%BC-50%D1%8F%D1%80%D0%B4-40-detail.html",
     "title_uk": "Атласна стрічка з оксамитовим бузком 2,5см/ 50ярдів 40"
-  },
-  {
-    "title": "Лента атласная с бархатом фиолетовая 1см/ 50ярд 44#",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/lenty/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%B1%D0%B0%D1%80%D1%85%D0%B0%D1%82%D0%BD%D0%B0%D1%8F/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%B1%D0%B0%D1%80%D1%85%D0%B0%D1%82%D0%BD%D0%B0%D1%8F-0,6-1,0-1,5%D1%81%D0%BC/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%B0%D1%82%D0%BB%D0%B0%D1%81%D0%BD%D0%B0%D1%8F-%D1%81-%D0%B1%D0%B0%D1%80%D1%85%D0%B0%D1%82%D0%BE%D0%BC-2-5%D1%81%D0%BC-50%D1%8F%D1%80%D0%B4-13617-15745-16084-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20260826_132953%20copy_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#E4D581",
-        "hue_deg": 50.9,
-        "hue_from_deg": 38.9,
-        "hue_to_deg": 62.9,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 76.8,
-        "lightness_to": 92.8,
-        "lab_hue_deg": 98.4,
-        "share": 1.0,
-        "rgb": [
-          228,
-          213,
-          129
-        ],
-        "lab": [
-          84.75,
-          -6.39,
-          43.13
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/lenty/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%BE%D0%BA%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D0%B2%D0%B0/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%BE%D0%BA%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D0%B2%D0%B0-1%D1%81%D0%BC-1,5%D1%81%D0%BC/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%BE%D0%BA%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D0%B2%D0%B0-%D1%84%D1%96%D0%BE%D0%BB%D0%B5%D1%82%D0%BE%D0%B2%D0%B0-1%D1%81%D0%BC-50%D1%8F%D1%80%D0%B4%D1%96%D0%B2-44-detail.html",
-    "title_uk": "Стрічка оксамитова фіолетова 1см/ 50ярдів 44#"
   },
   {
     "title": "Лента атласная с бархатом черная 1.5см/ 50ярд",
@@ -190856,41 +190750,6 @@
     "title_uk": "Стрічка оксамитова червона з ниткою 2,5см/50ярд"
   },
   {
-    "title": "Лента бархатная красная с ниткой С23 1,0см/ 50ярд",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/lenty/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%B1%D0%B0%D1%80%D1%85%D0%B0%D1%82%D0%BD%D0%B0%D1%8F/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%B1%D0%B0%D1%80%D1%85%D0%B0%D1%82%D0%BD%D0%B0%D1%8F-0,6-1,0-1,5%D1%81%D0%BC/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%B1%D0%B0%D1%80%D1%85%D0%B0%D1%82%D0%BD%D0%B0%D1%8F-%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F-%D1%81-%D0%BD%D0%B8%D1%82%D0%BA%D0%BE%D0%B9-%D1%8123-1,0%D1%81%D0%BC-50%D1%8F%D1%80%D0%B4-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20250905_172206%20copy_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#A13737",
-        "hue_deg": 0.0,
-        "hue_from_deg": 348.0,
-        "hue_to_deg": 12.0,
-        "hue_wraps_zero": true,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 30.9,
-        "lightness_to": 46.9,
-        "lab_hue_deg": 28.9,
-        "share": 1.0,
-        "rgb": [
-          161,
-          55,
-          55
-        ],
-        "lab": [
-          38.94,
-          43.68,
-          24.13
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/lenty/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%BE%D0%BA%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D0%B2%D0%B0/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%BE%D0%BA%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D0%B2%D0%B0-1%D1%81%D0%BC-1,5%D1%81%D0%BC/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%BE%D0%BA%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D0%B2%D0%B0-%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B0-%D0%B7-%D0%BD%D0%B8%D1%82%D0%BA%D0%BE%D1%8E-%D1%8123-1,0%D1%81%D0%BC-50%D1%8F%D1%80%D0%B4-detail.html",
-    "title_uk": "Стрічка оксамитова червона з ниткою С23 1,0см/50ярд"
-  },
-  {
     "title": "Лента бархатная темно-зеленая с ниткой 2,5см/ 50ярд",
     "sku": "",
     "product_url": "https://decor-opt.com.ua/novinki/lenty/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D1%82%D0%BA%D0%B0%D0%BD%D0%B5%D0%B2%D0%B0%D1%8F/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%B1%D0%B0%D1%80%D1%85%D0%B0%D1%82%D0%BD%D0%B0%D1%8F-%D1%82%D0%B5%D0%BC%D0%BD%D0%BE-%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D0%B0%D1%8F-%D1%81-%D0%BD%D0%B8%D1%82%D0%BA%D0%BE%D0%B9-2,5%D1%81%D0%BC-50%D1%8F%D1%80%D0%B4-detail.html",
@@ -191293,7 +191152,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/lenty/polipropilen/polipropilen-2-sm/lenta-seraya-2sm-50yard-detail.html",
-    "title_uk": "Стрічка в ас. 2см/50ярд"
+    "title_uk": null
   },
   {
     "title": "Лента в асс. 2см/50ярд (plastiflora )",
@@ -191304,7 +191163,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/lenty/polipropilen/polipropilen-2-sm/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%B2-%D0%B0%D1%81%D1%81-2%D1%81%D0%BC-50%D1%8F%D1%80%D0%B4-815-11694-detail.html",
-    "title_uk": "Стрічка в. 2 см/50 ярдів (пластифлора)"
+    "title_uk": null
   },
   {
     "title": "Лента Вечная память красная 5см/50ярд",
@@ -198034,6 +197893,168 @@
     "status": "ok",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/lenty/organza/organza-4-sm/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%B7-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B7%D0%B8-%D1%87%D0%BE%D1%80%D0%BD%D0%B8%D1%87%D0%BD%D0%B0-4-%D1%81%D0%BC-50-%D1%8F%D1%80%D0%B4%D1%96%D0%B2-%D0%B0%D1%80%D1%82-34-detail.html",
     "title_uk": "Стрічка з органзи чорнична 4 см 50 ярдів арт.34"
+  },
+  {
+    "title": "Лента органза Елки 2,5см/25ярд D13701",
+    "sku": "",
+    "product_url": "https://decor-opt.com.ua/novinki/%D0%BA-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%BC-%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC/zimnij-dekor/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B7%D0%B0-%D0%B5%D0%BB%D0%BA%D0%B8-2,5%D1%81%D0%BC-25%D1%8F%D1%80%D0%B4-d13701-detail.html",
+    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20261125_140949%20copy_600x0.jpg",
+    "photo_index": 1,
+    "colors": [
+      {
+        "hex": "#BF564D",
+        "hue_deg": 4.7,
+        "hue_from_deg": 352.7,
+        "hue_to_deg": 16.7,
+        "hue_wraps_zero": true,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 41.8,
+        "lightness_to": 57.8,
+        "lab_hue_deg": 31.9,
+        "share": 0.6182,
+        "rgb": [
+          191,
+          86,
+          77
+        ],
+        "lab": [
+          49.81,
+          41.48,
+          25.83
+        ]
+      },
+      {
+        "hex": "#D1A668",
+        "hue_deg": 35.4,
+        "hue_from_deg": 23.4,
+        "hue_to_deg": 47.4,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 62.6,
+        "lightness_to": 78.6,
+        "lab_hue_deg": 77.6,
+        "share": 0.1968,
+        "rgb": [
+          209,
+          166,
+          104
+        ],
+        "lab": [
+          70.61,
+          8.31,
+          37.63
+        ]
+      },
+      {
+        "hex": "#E6E6DF",
+        "hue_deg": null,
+        "hue_from_deg": null,
+        "hue_to_deg": null,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 83.1,
+        "lightness_to": 99.1,
+        "lab_hue_deg": null,
+        "share": 0.1851,
+        "rgb": [
+          230,
+          230,
+          223
+        ],
+        "lab": [
+          91.09,
+          -1.06,
+          3.29
+        ]
+      }
+    ],
+    "status": "ok",
+    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BA-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%BC-%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC/zimnij-dekor/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B7%D0%B0-%D1%8F%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8-2,5%D1%81%D0%BC-25%D1%8F%D1%80%D0%B4-d13701-detail.html",
+    "title_uk": null
+  },
+  {
+    "title": "Лента органза Елки 2,5см/25ярд D13701",
+    "sku": "",
+    "product_url": "https://decor-opt.com.ua/novinki/lenty/organza/%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B7%D0%B0-2,5-%D1%81%D0%BC/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B7%D0%B0-%D0%B5%D0%BB%D0%BA%D0%B8-2,5%D1%81%D0%BC-25%D1%8F%D1%80%D0%B4-d13701-detail.html",
+    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20261125_140949%20copy_600x0.jpg",
+    "photo_index": 1,
+    "colors": [
+      {
+        "hex": "#BF564D",
+        "hue_deg": 4.7,
+        "hue_from_deg": 352.7,
+        "hue_to_deg": 16.7,
+        "hue_wraps_zero": true,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 41.8,
+        "lightness_to": 57.8,
+        "lab_hue_deg": 31.9,
+        "share": 0.6374,
+        "rgb": [
+          191,
+          86,
+          77
+        ],
+        "lab": [
+          49.81,
+          41.48,
+          25.83
+        ]
+      },
+      {
+        "hex": "#D1A668",
+        "hue_deg": 35.4,
+        "hue_from_deg": 23.4,
+        "hue_to_deg": 47.4,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 62.6,
+        "lightness_to": 78.6,
+        "lab_hue_deg": 77.6,
+        "share": 0.2029,
+        "rgb": [
+          209,
+          166,
+          104
+        ],
+        "lab": [
+          70.61,
+          8.31,
+          37.63
+        ]
+      },
+      {
+        "hex": "#C2B572",
+        "hue_deg": 50.3,
+        "hue_from_deg": 38.3,
+        "hue_to_deg": 62.3,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 65.3,
+        "lightness_to": 81.3,
+        "lab_hue_deg": 98.1,
+        "share": 0.1597,
+        "rgb": [
+          194,
+          181,
+          114
+        ],
+        "lab": [
+          73.31,
+          -5.12,
+          35.83
+        ]
+      }
+    ],
+    "status": "ok",
+    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/lenty/organza/%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B7%D0%B0-2,5-%D1%81%D0%BC/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B7%D0%B0-%D1%8F%D0%BB%D0%B8%D0%BD%D0%BA%D0%B8-2,5%D1%81%D0%BC-25%D1%8F%D1%80%D0%B4-d13701-detail.html",
+    "title_uk": null
   },
   {
     "title": "Лента органза желтая 0,6 см 50ярд 15",
@@ -205544,6 +205565,284 @@
     "status": "ok",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/lenty/atlasnye/%D0%B0%D1%82%D0%BB%D0%B0%D1%81%D0%BD%D0%B0%D1%8F-1,0-%D1%81%D0%BC-%D1%81-%D0%BD%D0%B0%D0%B4%D0%BF%D0%B8%D1%81%D1%8C%D1%8E/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B7%D0%B0-%D0%B7%D1%96-%D1%81%D0%BD%D1%96%D0%B3%D0%BE%D0%BC-1,2%D1%81%D0%BC-25%D1%8F%D1%80%D0%B4-detail.html",
     "title_uk": "Стрічка органза зі снігом 1,2см/25ярд"
+  },
+  {
+    "title": "Лента органза Снежинки 2,5см/25ярд D13701",
+    "sku": "",
+    "product_url": "https://decor-opt.com.ua/novinki/%D0%BA-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%BC-%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC/zimnij-dekor/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B7%D0%B0-%D1%81%D0%BD%D0%B5%D0%B6%D0%B8%D0%BD%D0%BA%D0%B8-2,5%D1%81%D0%BC-25%D1%8F%D1%80%D0%B4-d13701-detail.html",
+    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20261125_141145%20copy_600x0.jpg",
+    "photo_index": 1,
+    "colors": [
+      {
+        "hex": "#C45B55",
+        "hue_deg": 3.2,
+        "hue_from_deg": 351.2,
+        "hue_to_deg": 15.2,
+        "hue_wraps_zero": true,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 43.6,
+        "lightness_to": 59.6,
+        "lab_hue_deg": 29.7,
+        "share": 0.6528,
+        "rgb": [
+          196,
+          91,
+          85
+        ],
+        "lab": [
+          51.64,
+          41.69,
+          23.79
+        ]
+      },
+      {
+        "hex": "#E6C074",
+        "hue_deg": 40.0,
+        "hue_from_deg": 28.0,
+        "hue_to_deg": 52.0,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 71.4,
+        "lightness_to": 87.4,
+        "lab_hue_deg": 84.5,
+        "share": 0.1919,
+        "rgb": [
+          230,
+          192,
+          116
+        ],
+        "lab": [
+          79.44,
+          4.16,
+          43.01
+        ]
+      },
+      {
+        "hex": "#ECEBE2",
+        "hue_deg": null,
+        "hue_from_deg": null,
+        "hue_to_deg": null,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 84.8,
+        "lightness_to": 100.0,
+        "lab_hue_deg": 105.7,
+        "share": 0.1553,
+        "rgb": [
+          236,
+          235,
+          226
+        ],
+        "lab": [
+          92.77,
+          -1.21,
+          4.3
+        ]
+      }
+    ],
+    "status": "ok",
+    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BA-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%BC-%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC/zimnij-dekor/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B7%D0%B0-%D1%81%D0%BD%D1%96%D0%B6%D0%B8%D0%BD%D0%BA%D0%B8-2,5%D1%81%D0%BC-25%D1%8F%D1%80%D0%B4-d13701-detail.html",
+    "title_uk": null
+  },
+  {
+    "title": "Лента органза Снежинки 2,5см/25ярд D13701",
+    "sku": "",
+    "product_url": "https://decor-opt.com.ua/novinki/lenty/organza/%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B7%D0%B0-2,5-%D1%81%D0%BC/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B7%D0%B0-%D1%81%D0%BD%D0%B5%D0%B6%D0%B8%D0%BD%D0%BA%D0%B8-2,5%D1%81%D0%BC-25%D1%8F%D1%80%D0%B4-d13701-detail.html",
+    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20261125_141145%20copy_600x0.jpg",
+    "photo_index": 1,
+    "colors": [
+      {
+        "hex": "#C45B55",
+        "hue_deg": 3.2,
+        "hue_from_deg": 351.2,
+        "hue_to_deg": 15.2,
+        "hue_wraps_zero": true,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 43.6,
+        "lightness_to": 59.6,
+        "lab_hue_deg": 29.7,
+        "share": 0.6528,
+        "rgb": [
+          196,
+          91,
+          85
+        ],
+        "lab": [
+          51.64,
+          41.69,
+          23.79
+        ]
+      },
+      {
+        "hex": "#E6C074",
+        "hue_deg": 40.0,
+        "hue_from_deg": 28.0,
+        "hue_to_deg": 52.0,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 71.4,
+        "lightness_to": 87.4,
+        "lab_hue_deg": 84.5,
+        "share": 0.1919,
+        "rgb": [
+          230,
+          192,
+          116
+        ],
+        "lab": [
+          79.44,
+          4.16,
+          43.01
+        ]
+      },
+      {
+        "hex": "#ECEBE2",
+        "hue_deg": null,
+        "hue_from_deg": null,
+        "hue_to_deg": null,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 84.8,
+        "lightness_to": 100.0,
+        "lab_hue_deg": 105.7,
+        "share": 0.1553,
+        "rgb": [
+          236,
+          235,
+          226
+        ],
+        "lab": [
+          92.77,
+          -1.21,
+          4.3
+        ]
+      }
+    ],
+    "status": "ok",
+    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/lenty/organza/%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B7%D0%B0-2,5-%D1%81%D0%BC/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B7%D0%B0-%D1%81%D0%BD%D1%96%D0%B6%D0%B8%D0%BD%D0%BA%D0%B8-2,5%D1%81%D0%BC-25%D1%8F%D1%80%D0%B4-d13701-detail.html",
+    "title_uk": null
+  },
+  {
+    "title": "Лента органза Снежинки 4,0см/25ярд D13801",
+    "sku": "",
+    "product_url": "https://decor-opt.com.ua/novinki/%D0%BA-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%BC-%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC/zimnij-dekor/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B7%D0%B0-%D1%81%D0%BD%D0%B5%D0%B6%D0%B8%D0%BD%D0%BA%D0%B8-4,0%D1%81%D0%BC-25%D1%8F%D1%80%D0%B4-d13801-detail.html",
+    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20261125_141335%20copy_600x0.jpg",
+    "photo_index": 1,
+    "colors": [
+      {
+        "hex": "#5C6F5A",
+        "hue_deg": 114.3,
+        "hue_from_deg": 102.3,
+        "hue_to_deg": 126.3,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 36.7,
+        "lightness_to": 52.7,
+        "lab_hue_deg": 141.0,
+        "share": 0.5697,
+        "rgb": [
+          92,
+          111,
+          90
+        ],
+        "lab": [
+          44.66,
+          -11.15,
+          9.02
+        ]
+      },
+      {
+        "hex": "#DDCE9C",
+        "hue_deg": 46.2,
+        "hue_from_deg": 34.2,
+        "hue_to_deg": 58.2,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 74.9,
+        "lightness_to": 90.9,
+        "lab_hue_deg": 95.6,
+        "share": 0.4303,
+        "rgb": [
+          221,
+          206,
+          156
+        ],
+        "lab": [
+          82.88,
+          -2.64,
+          26.86
+        ]
+      }
+    ],
+    "status": "ok",
+    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BA-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%BC-%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC/zimnij-dekor/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B7%D0%B0-%D1%81%D0%BD%D1%96%D0%B6%D0%B8%D0%BD%D0%BA%D0%B8-4,0%D1%81%D0%BC-25%D1%8F%D1%80%D0%B4-d13801-detail.html",
+    "title_uk": null
+  },
+  {
+    "title": "Лента органза Снежинки 4,0см/25ярд D13801",
+    "sku": "",
+    "product_url": "https://decor-opt.com.ua/novinki/lenty/organza/organza-4-sm/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B7%D0%B0-%D1%81%D0%BD%D0%B5%D0%B6%D0%B8%D0%BD%D0%BA%D0%B8-4,0%D1%81%D0%BC-25%D1%8F%D1%80%D0%B4-d13801-detail.html",
+    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20261125_141335%20copy_600x0.jpg",
+    "photo_index": 1,
+    "colors": [
+      {
+        "hex": "#5C6F5A",
+        "hue_deg": 114.3,
+        "hue_from_deg": 102.3,
+        "hue_to_deg": 126.3,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 36.7,
+        "lightness_to": 52.7,
+        "lab_hue_deg": 141.0,
+        "share": 0.5697,
+        "rgb": [
+          92,
+          111,
+          90
+        ],
+        "lab": [
+          44.66,
+          -11.15,
+          9.02
+        ]
+      },
+      {
+        "hex": "#DDCE9C",
+        "hue_deg": 46.2,
+        "hue_from_deg": 34.2,
+        "hue_to_deg": 58.2,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 74.9,
+        "lightness_to": 90.9,
+        "lab_hue_deg": 95.6,
+        "share": 0.4303,
+        "rgb": [
+          221,
+          206,
+          156
+        ],
+        "lab": [
+          82.88,
+          -2.64,
+          26.86
+        ]
+      }
+    ],
+    "status": "ok",
+    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/lenty/organza/organza-4-sm/%D1%81%D1%82%D1%80%D1%96%D1%87%D0%BA%D0%B0-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B7%D0%B0-%D1%81%D0%BD%D1%96%D0%B6%D0%B8%D0%BD%D0%BA%D0%B8-4,0%D1%81%D0%BC-25%D1%8F%D1%80%D0%B4-d13801-detail.html",
+    "title_uk": null
   },
   {
     "title": "Лента органза снежинки бол. 1,2см/25ярд",
@@ -232748,7 +233047,7 @@
     "title_uk": "Темно-малинова репсова стрічка 0,9 см 25 ярдів арт.28"
   },
   {
-    "title": "Лента репсовая темно-зеленая 2,5 см 25 249арт",
+    "title": "Лента репсовая темно-зеленая 2,5 см 25 249/0593арт",
     "sku": "",
     "product_url": "https://decor-opt.com.ua/novinki/lenty/repsovye/repsovaya-2-5-sm/%D0%BB%D0%B5%D0%BD%D1%82%D0%B0-%D1%80%D0%B5%D0%BF%D1%81%D0%BE%D0%B2%D0%B0%D1%8F-%D1%82%D0%B5%D0%BC%D0%BD%D0%BE-%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D0%B0%D1%8F-2,5-%D1%81%D0%BC-25-249%D0%B0%D1%80%D1%82-detail.html",
     "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/IMG_0567%20copy1_600x0.jpg",
@@ -254146,41 +254445,6 @@
     "title_uk": "Оазисне кільце на пластику 10х4 см 2303"
   },
   {
-    "title": "Оазис RING на пластике 14(6)х5 см 2305",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/oazis/%D0%BE%D0%B0%D0%B7%D0%B8%D1%81-ring-%D0%BD%D0%B0-%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D0%BA%D0%B5-14%D1%855-%D1%81%D0%BC-2305-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/%D0%98%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20004%20(%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F)%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F8_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#557264",
-        "hue_deg": 151.0,
-        "hue_from_deg": 139.0,
-        "hue_to_deg": 163.0,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 37.5,
-        "lightness_to": 53.5,
-        "lab_hue_deg": 162.5,
-        "share": 1.0,
-        "rgb": [
-          85,
-          114,
-          100
-        ],
-        "lab": [
-          45.51,
-          -13.7,
-          4.33
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/oazis/%D0%BE%D0%B0%D0%B7%D0%B8%D1%81-ring-%D0%BD%D0%B0-%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D0%BA%D0%B5-14%D1%855-%D1%81%D0%BC-2305-detail.html",
-    "title_uk": "КІЛЬЦЕ Oasis на пластику 14(6)x5 см 2305"
-  },
-  {
     "title": "Оазис Виктория Normal 24х11х7,5см",
     "sku": "",
     "product_url": "https://decor-opt.com.ua/novinki/oazis/%D0%BE%D0%B0%D0%B7%D0%B8%D1%81-%D0%B2%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B8%D1%8F-normal-24%D1%8511%D1%857,5%D1%81%D0%BC-9-detail.html",
@@ -269407,7 +269671,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D1%96%D1%80%D1%8F-%D0%B2-%D0%BF%D0%B0%D1%87%D0%BA%D0%B0%D1%85/%D0%BF%D1%96%D1%80%D1%8F-%D1%80%D1%96%D0%B7%D0%BD%D0%BE%D0%BA%D0%BE%D0%BB%D1%8C%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D0%B9-%D0%BC%D1%96%D0%BA%D1%81/%D0%BF%D0%B5%D1%80%D0%BE-%D0%BF%D1%83%D1%85%D0%BE%D0%B2%D0%B5-%D0%BF%D0%B0%D1%81%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9-%D0%BC%D1%96%D0%BA%D1%81-8-12%D1%81%D0%BC-45-50%D1%88%D1%82-detail.html",
-    "title_uk": "Перо пухове пастельний Мікс 8-12см/45-50шт"
+    "title_uk": null
   },
   {
     "title": "Перо пуховое персиковое 8-12см/45-50шт",
@@ -273832,7 +274096,7 @@
     "colors": [],
     "status": "review: no non-gray product pixels",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F-1/%D0%BF%D0%B5%D1%80%D0%BE-%D1%81%D1%82%D1%80%D0%B0%D1%83%D1%81%D0%B0-%D1%81%D0%B5%D1%80%D0%BE%D0%B5-%D0%BF%D0%B0%D1%81%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D0%BF%D1%83%D1%85%D0%BE%D0%B2%D0%BE%D0%B5-25-30%D1%81%D0%BC-detail.html",
-    "title_uk": "Перо страуса сіре пастельний пух 25-30см"
+    "title_uk": null
   },
   {
     "title": "Перо страуса серое пуховое 13-19см",
@@ -273878,7 +274142,7 @@
     "colors": [],
     "status": "review: no non-gray product pixels",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F-1/%D0%BF%D0%B5%D1%80%D0%BE-%D1%81%D1%82%D1%80%D0%B0%D1%83%D1%81%D0%B0-%D1%81%D0%B5%D1%80%D0%BE%D0%B5-%D0%BF%D1%83%D1%85%D0%BE%D0%B2%D0%BE%D0%B5-20-25%D1%81%D0%BC-detail.html",
-    "title_uk": "Страусине перо сіре пухове 20-25см"
+    "title_uk": null
   },
   {
     "title": "Перо страуса серое пуховое 30-35см",
@@ -273889,7 +274153,7 @@
     "colors": [],
     "status": "review: no non-gray product pixels",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F-1/%D0%BF%D0%B5%D1%80%D0%BE-%D1%81%D1%82%D1%80%D0%B0%D1%83%D1%81%D0%B0-%D1%81%D0%B5%D1%80%D0%BE%D0%B5-%D0%BF%D1%83%D1%85%D0%BE%D0%B2%D0%BE%D0%B5-30-35%D1%81%D0%BC-9020-detail.html",
-    "title_uk": "Страусине перо сіре пухове 30-35см"
+    "title_uk": null
   },
   {
     "title": "Перо страуса синее пуховое 14-19см",
@@ -281159,7 +281423,7 @@
     "colors": [],
     "status": "review: no non-gray product pixels",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D0%B5%D1%80%D0%BE-%D1%8E%D0%B1%D0%BA%D0%B0/%D0%BF%D1%96%D1%80%D1%94%D0%B2%D0%B0-%D0%BF%D1%83%D1%85%D0%BE%D0%B2%D0%B0-%D1%81%D0%BF%D1%96%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%B0-%D1%81%D0%B2%D1%96%D1%82%D0%BB%D0%BE-%D1%81%D1%96%D1%80%D0%B0-8-10%D1%81%D0%BC-45-47%D1%81%D0%BC-detail.html",
-    "title_uk": "Пір'єва пухова спідничка світло-сіра 8-10см/45-47см"
+    "title_uk": null
   },
   {
     "title": "Перо-юбка пуховая синяя 8-10см/45-47см",
@@ -281205,7 +281469,7 @@
     "colors": [],
     "status": "review: no non-gray product pixels",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D0%B5%D1%80%D0%BE-%D1%8E%D0%B1%D0%BA%D0%B0/%D0%BF%D1%96%D1%80%D1%94%D0%B2%D0%B0-%D0%BF%D1%83%D1%85%D0%BE%D0%B2%D0%B0-%D1%81%D0%BF%D1%96%D0%B4%D0%BD%D0%B8%D1%87%D0%BA%D0%B0-%D1%82%D0%B5%D0%BC%D0%BD%D0%BE-%D1%81%D1%96%D1%80%D0%B0-8-10%D1%81%D0%BC-45-47%D1%81%D0%BC-detail.html",
-    "title_uk": "Пір'єва пухова спідничка темно-сіра 8-10см/45-47см"
+    "title_uk": null
   },
   {
     "title": "Перо-юбка пуховая темно-фиолетовая 8-10см/45-47см",
@@ -283197,7 +283461,7 @@
     "colors": [],
     "status": "review: no non-gray product pixels",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D0%B5%D1%80%D0%BE-%D1%8E%D0%B1%D0%BA%D0%B0/%D0%BF%D0%B5%D1%80%D0%BE-%D1%8E%D0%B1%D0%BA%D0%B0-%D1%81%D1%82%D1%80%D0%B0%D1%83%D1%81%D0%B0-%D1%82%D0%B5%D0%BC%D0%BD%D0%BE-%D1%81%D0%B5%D1%80%D0%B0%D1%8F-10-18%D1%81%D0%BC-45-47%D1%81%D0%BC-detail.html",
-    "title_uk": "Спідниця зі страусиного пір'я темно-сіра 10-18см/45-47см"
+    "title_uk": null
   },
   {
     "title": "Перо-юбка страуса фиолетовая 10-18см45-47см",
@@ -283721,7 +283985,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D1%96%D1%80%D1%8F-%D0%B2-%D0%BF%D0%B0%D1%87%D0%BA%D0%B0%D1%85/%D0%BF%D1%96%D1%80%D1%8F-%D1%80%D1%96%D0%B7%D0%BD%D0%BE%D0%BA%D0%BE%D0%BB%D1%8C%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D0%B9-%D0%BC%D1%96%D0%BA%D1%81/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F-%D0%B0%D1%81%D1%81%D0%BE%D1%80%D1%82%D0%B8-12-15-%D1%81%D0%BC-50%D1%88%D1%82-detail.html",
-    "title_uk": "Пір'я в асортименті 12-15 см 50шт"
+    "title_uk": null
   },
   {
     "title": "Перья ассорти пастельное New 5-15 см 100 шт",
@@ -283732,7 +283996,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D1%96%D1%80%D1%8F-%D0%B2-%D0%BF%D0%B0%D1%87%D0%BA%D0%B0%D1%85/%D0%BF%D1%96%D1%80%D1%8F-%D1%80%D1%96%D0%B7%D0%BD%D0%BE%D0%BA%D0%BE%D0%BB%D1%8C%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D0%B9-%D0%BC%D1%96%D0%BA%D1%81/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F-%D0%B0%D1%81%D1%81%D0%BE%D1%80%D1%82%D0%B8-%D0%BF%D0%B0%D1%81%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-5-15-%D1%81%D0%BC-100-%D1%88%D1%82-13476-detail.html",
-    "title_uk": "Пір'я пастельні асорті Новинки 5-15 см 100 шт"
+    "title_uk": null
   },
   {
     "title": "Перья ассорти пастельное New2 5-15 см 100 шт",
@@ -283743,7 +284007,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D1%96%D1%80%D1%8F-%D0%B2-%D0%BF%D0%B0%D1%87%D0%BA%D0%B0%D1%85/%D0%BF%D1%96%D1%80%D1%8F-%D1%80%D1%96%D0%B7%D0%BD%D0%BE%D0%BA%D0%BE%D0%BB%D1%8C%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D0%B9-%D0%BC%D1%96%D0%BA%D1%81/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F-%D0%B0%D1%81%D1%81%D0%BE%D1%80%D1%82%D0%B8-%D0%BF%D0%B0%D1%81%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-new2-5-15-%D1%81%D0%BC-100-%D1%88%D1%82-detail.html",
-    "title_uk": "Пір'я пастельні асорті New2 5-15 см 100 шт"
+    "title_uk": null
   },
   {
     "title": "Перья ассорти пудрово-зеленое New 5-15 см 100 шт",
@@ -283754,7 +284018,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D1%96%D1%80%D1%8F-%D0%B2-%D0%BF%D0%B0%D1%87%D0%BA%D0%B0%D1%85/%D0%BF%D1%96%D1%80%D1%8F-%D1%80%D1%96%D0%B7%D0%BD%D0%BE%D0%BA%D0%BE%D0%BB%D1%8C%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D0%B9-%D0%BC%D1%96%D0%BA%D1%81/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F-%D0%B0%D1%81%D1%81%D0%BE%D1%80%D1%82%D0%B8-%D0%BF%D0%B0%D1%81%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-new-5-15-%D1%81%D0%BC-100-%D1%88%D1%82-13476-detail.html",
-    "title_uk": "Пір'я асорті пудрово-зелені Нові 5-15 см 100 шт"
+    "title_uk": null
   },
   {
     "title": "Перья ассорти темное New 5-15 см 100 шт",
@@ -283765,7 +284029,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D1%96%D1%80%D1%8F-%D0%B2-%D0%BF%D0%B0%D1%87%D0%BA%D0%B0%D1%85/%D0%BF%D1%96%D1%80%D1%8F-%D1%80%D1%96%D0%B7%D0%BD%D0%BE%D0%BA%D0%BE%D0%BB%D1%8C%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D0%B9-%D0%BC%D1%96%D0%BA%D1%81/%D0%BF%D1%96%D1%80%D1%8F-%D0%B0%D1%81%D0%BE%D1%80%D1%82%D1%96-%D1%82%D0%B5%D0%BC%D0%BD%D0%B8%D0%B9-%D0%BF%D0%B0%D1%81%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9-%D0%BC%D1%96%D0%BA%D1%81-5-15-%D1%81%D0%BC-100-%D1%88%D1%82-detail.html",
-    "title_uk": "Пір'я асорті темний пастельний мікс 5-15 см 100 шт"
+    "title_uk": null
   },
   {
     "title": "Перья белые 10-17 см 50 шт",
@@ -284617,87 +284881,6 @@
     "status": "ok",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D1%96%D1%80%D1%8F-%D0%B2-%D0%BF%D0%B0%D1%87%D0%BA%D0%B0%D1%85/%D0%BF%D1%96%D1%80%D1%8F-%D0%BA%D0%BE%D0%BB%D1%8C%D0%BE%D1%80%D0%BE%D0%B2%D1%96-50%D1%88%D1%82/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F-%D0%B2%D0%B8%D1%88%D0%BD%D0%B5%D0%B2%D1%8B%D0%B5-%D1%81-%D1%87%D0%B5%D1%80%D0%BD%D1%8B%D0%BC-%D0%BA%D0%BE%D0%BD%D1%87%D0%B8%D0%BA%D0%BE%D0%BC-4-8%D1%81%D0%BC-50-%D1%88%D1%82-detail.html",
     "title_uk": "Пір'я вишневі з чорним кінчиком 4-8см/50 шт"
-  },
-  {
-    "title": "Перья глаз павлина для ювел. 10-12см/1шт",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F-%D0%BF%D0%B0%D0%B2%D0%BB%D0%B8%D0%BD%D0%B0/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F-%D0%B3%D0%BB%D0%B0%D0%B7-%D0%BF%D0%B0%D0%B2%D0%BB%D0%B8%D0%BD%D0%B0-%D0%B4%D0%BB%D1%8F-%D1%8E%D0%B2%D0%B5%D0%BB-9-14%D1%81%D0%BC-10%D1%88%D1%82-7779-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20240617_170737%20(%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F)_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#4D543F",
-        "hue_deg": 80.0,
-        "hue_from_deg": 68.0,
-        "hue_to_deg": 92.0,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 26.6,
-        "lightness_to": 42.6,
-        "lab_hue_deg": 121.6,
-        "share": 0.7323,
-        "rgb": [
-          77,
-          84,
-          63
-        ],
-        "lab": [
-          34.61,
-          -7.07,
-          11.49
-        ]
-      },
-      {
-        "hex": "#2F2E27",
-        "hue_deg": null,
-        "hue_from_deg": null,
-        "hue_to_deg": null,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 10.8,
-        "lightness_to": 26.8,
-        "lab_hue_deg": 105.2,
-        "share": 0.1515,
-        "rgb": [
-          47,
-          46,
-          39
-        ],
-        "lab": [
-          18.83,
-          -1.29,
-          4.74
-        ]
-      },
-      {
-        "hex": "#212A42",
-        "hue_deg": 223.6,
-        "hue_from_deg": 211.6,
-        "hue_to_deg": 235.6,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 9.3,
-        "lightness_to": 25.3,
-        "lab_hue_deg": 283.4,
-        "share": 0.1162,
-        "rgb": [
-          33,
-          42,
-          66
-        ],
-        "lab": [
-          17.34,
-          3.82,
-          -16.1
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F-%D0%BF%D0%B0%D0%B2%D0%BB%D0%B8%D0%BD%D0%B0/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F-%D0%B3%D0%BB%D0%B0%D0%B7-%D0%BF%D0%B0%D0%B2%D0%BB%D0%B8%D0%BD%D0%B0-%D0%B4%D0%BB%D1%8F-%D1%8E%D0%B2%D0%B5%D0%BB-9-14%D1%81%D0%BC-10%D1%88%D1%82-7779-detail.html",
-    "title_uk": "Пір'я око павича для ювелір. 10-12см/1шт"
   },
   {
     "title": "Перья глаз павлина крем для ювел. 9-14см/5 шт",
@@ -290320,7 +290503,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D1%96%D1%80%D1%8F-%D0%B2-%D0%BF%D0%B0%D1%87%D0%BA%D0%B0%D1%85/%D0%BF%D1%96%D1%80%D1%8F-%D1%80%D1%96%D0%B7%D0%BD%D0%BE%D0%BA%D0%BE%D0%BB%D1%8C%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D0%B9-%D0%BC%D1%96%D0%BA%D1%81/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F-%D0%BF%D0%B0%D1%81%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D0%B0%D1%81%D1%81%D0%BE%D1%80%D1%82%D0%B8-12-15%D1%81%D0%BC-50%D1%88%D1%82-detail.html",
-    "title_uk": "Пір'я пастельне асорті 12-15см/50шт"
+    "title_uk": null
   },
   {
     "title": "Перья пастельные ассорти 16-20см/≈50 шт",
@@ -290331,7 +290514,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D1%96%D1%80%D1%8F-%D0%B2-%D0%BF%D0%B0%D1%87%D0%BA%D0%B0%D1%85/%D0%BF%D1%96%D1%80%D1%8F-%D1%80%D1%96%D0%B7%D0%BD%D0%BE%D0%BA%D0%BE%D0%BB%D1%8C%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D0%B9-%D0%BC%D1%96%D0%BA%D1%81/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F-%D1%81-%D0%BF%D1%83%D1%85%D0%BE%D0%BC-%D0%BF%D0%B0%D1%81%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D0%B0%D1%81%D1%81%D0%BE%D1%80%D1%82%D0%B8-10-20%D1%81%D0%BC-50-%D1%88%D1%82-detail.html",
-    "title_uk": "Пір'я пастельне асорті 16-20см/≈50 шт"
+    "title_uk": null
   },
   {
     "title": "Перья пастельные разноцветные 11-15 см 50 шт",
@@ -295259,7 +295442,7 @@
     "colors": [],
     "status": "review: no non-gray product pixels",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D1%96%D1%80%D1%8F-%D0%B2-%D0%BF%D0%B0%D1%87%D0%BA%D0%B0%D1%85/%D0%BF%D1%96%D1%80%D1%8F-%D0%BA%D0%BE%D0%BB%D1%8C%D0%BE%D1%80%D0%BE%D0%B2%D1%96-50%D1%88%D1%82/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F-%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B5-%D0%BF%D1%83%D1%85%D0%BE%D0%B2%D1%8B%D0%B5-%D0%BF%D1%80%D0%BE%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-6-13%D1%81%D0%BC-50%D1%88%D1%82-14797-14801-15520-15521-16840-16841-17290-detail.html",
-    "title_uk": "Темно-сірі пухові пір'я проріджені 8-16см 50шт"
+    "title_uk": null
   },
   {
     "title": "Перья темно-синего оттенка 5-15 см 100 шт",
@@ -298048,7 +298231,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BF%D0%B5%D1%80%D1%8C%D1%8F/%D0%BF%D1%96%D1%80%D1%8F-%D0%B2-%D0%BF%D0%B0%D1%87%D0%BA%D0%B0%D1%85/%D0%BF%D1%96%D1%80%D1%8F-%D1%80%D1%96%D0%B7%D0%BD%D0%BE%D0%BA%D0%BE%D0%BB%D1%8C%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D0%B9-%D0%BC%D1%96%D0%BA%D1%81/%D0%BF%D1%96%D1%80%D1%8F-%D0%BA%D0%BE%D0%BB%D1%8C%D0%BE%D1%80%D0%BE%D0%B2%D1%96-%D0%B0%D1%81%D0%BE%D1%80%D1%82%D1%96-16-20%D1%81%D0%BC-50-%D1%88%D1%82-detail.html",
-    "title_uk": "Пір'я кольорові асорті 16-20см/≈50 шт"
+    "title_uk": null
   },
   {
     "title": "Перья черные 11-15 см 50 шт",
@@ -310850,7 +311033,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C-%D0%BF%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%86%D1%8B-%D0%BE%D0%BF%D1%82%D0%BE%D0%BC/%D0%BF%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%86%D1%8B-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BE-%D0%B0%D1%81%D1%81%D0%BE%D1%80%D1%82%D0%B8-10-45%D0%BC%D0%BC-280%D0%B3%D1%80-428%D1%88%D1%82-14226-14227-detail.html",
-    "title_uk": "Ґудзики з дерева в асортименті 10-45 мм/≈280 гр/~428шт"
+    "title_uk": null
   },
   {
     "title": "Пуговицы дерево ассорти 9-60мм/≈280гр/~469шт",
@@ -310861,7 +311044,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C-%D0%BF%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%86%D1%8B-%D0%BE%D0%BF%D1%82%D0%BE%D0%BC/%D0%BF%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%86%D1%8B-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BE-%D0%B0%D1%81%D1%81%D0%BE%D1%80%D1%82%D0%B8-9-60%D0%BC%D0%BC-280%D0%B3%D1%80-469%D1%88%D1%82-14226-detail.html",
-    "title_uk": "Дерев'яні ґудзики в асортименті 9-60 мм/≈280 гр/~469шт"
+    "title_uk": null
   },
   {
     "title": "Пуговицы деревянные 290гр 15-40мм/≈350-400шт сер.1",
@@ -312402,7 +312585,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C-%D0%BF%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%86%D1%8B-%D0%BE%D0%BF%D1%82%D0%BE%D0%BC/%D0%BF%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%86%D1%8B-%D1%86%D0%B2%D0%B5%D1%82%D0%BD%D1%8B%D0%B5-%D1%87%D0%B5%D1%80%D0%BD%D0%BE-%D0%BA%D0%BE%D1%80%D0%B8%D1%87%D0%BD%D0%B5%D0%B2%D1%8B%D0%B5-%D0%B0%D1%81%D1%81%D0%BE%D1%80%D1%82%D0%B8-10-30%D0%BC%D0%BC-660%D0%B3%D1%80-13220-detail.html",
-    "title_uk": "Чорно-коричневі кольорові ґудзики в асортименті 10-30мм/280г/~660шт"
+    "title_uk": null
   },
   {
     "title": "Пуговицы цветные черные 10-30мм/≈280гр/~660шт",
@@ -318913,76 +319096,6 @@
     "title_uk": "Світлодіодні світильники для прикраси подарунків Різнокольоровий 3-зонний перемикач 3м/30L"
   },
   {
-    "title": "Светодиодные огни для подарочного украшения теплый свет 3-зонный переключатель 2м/20л",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B,-%D0%BA%D0%BB%D0%B5%D0%B9,-%D0%BA%D0%BB%D0%B5%D0%B5%D0%B2%D0%BE%D0%B9-%D0%BF%D0%B8%D1%81%D1%82%D0%BE%D0%BB%D0%B5%D1%82,-%D1%81%D0%BA%D0%BE%D1%82%D1%87,-%D0%B4%D1%8B%D1%80%D0%BE%D0%BA%D0%BE%D0%BB%D1%8B/%D1%81%D0%BA%D0%BE%D1%82%D1%87-%D0%B4%D0%B2%D1%83%D1%85%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D0%BD%D0%B8%D0%B9-7%D0%BC%D0%BC-11%D0%BC-15219-15220-16880-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20230811_161141%20(%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F)_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#D0C4A3",
-        "hue_deg": 44.0,
-        "hue_from_deg": 32.0,
-        "hue_to_deg": 56.0,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 71.3,
-        "lightness_to": 87.3,
-        "lab_hue_deg": 93.1,
-        "share": 1.0,
-        "rgb": [
-          208,
-          196,
-          163
-        ],
-        "lab": [
-          79.27,
-          -0.99,
-          18.01
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B,-%D0%BA%D0%BB%D0%B5%D0%B9,-%D0%BA%D0%BB%D0%B5%D0%B5%D0%B2%D0%BE%D0%B9-%D0%BF%D0%B8%D1%81%D1%82%D0%BE%D0%BB%D0%B5%D1%82,-%D1%81%D0%BA%D0%BE%D1%82%D1%87,-%D0%B4%D1%8B%D1%80%D0%BE%D0%BA%D0%BE%D0%BB%D1%8B/%D1%81%D0%BA%D0%BE%D1%82%D1%87-%D0%B4%D0%B2%D1%83%D1%85%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D0%BD%D0%B8%D0%B9-7%D0%BC%D0%BC-11%D0%BC-15219-15220-16880-detail.html",
-    "title_uk": "Світлодіодні вогники для подарункового прикраси тепле світло 3-зонний перемикач 2м/20л"
-  },
-  {
-    "title": "Светодиодные огни для подарочного украшения теплый свет 3-зонный переключатель 3м/30л",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B,-%D0%BA%D0%BB%D0%B5%D0%B9,-%D0%BA%D0%BB%D0%B5%D0%B5%D0%B2%D0%BE%D0%B9-%D0%BF%D0%B8%D1%81%D1%82%D0%BE%D0%BB%D0%B5%D1%82,-%D1%81%D0%BA%D0%BE%D1%82%D1%87,-%D0%B4%D1%8B%D1%80%D0%BE%D0%BA%D0%BE%D0%BB%D1%8B/%D1%81%D0%B2%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5-%D0%BE%D0%B3%D0%BD%D0%B8-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D0%BE%D0%B3%D0%BE-%D1%83%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D1%82%D0%B5%D0%BF%D0%BB%D1%8B%D0%B9-%D1%81%D0%B2%D0%B5%D1%82-3-%D0%B7%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D0%BB%D1%8E%D1%87%D0%B0%D1%82%D0%B5%D0%BB%D1%8C-3%D0%BC-30%D0%BB-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20230811_161141%20(%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F)_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#D0C4A3",
-        "hue_deg": 44.0,
-        "hue_from_deg": 32.0,
-        "hue_to_deg": 56.0,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 71.3,
-        "lightness_to": 87.3,
-        "lab_hue_deg": 93.1,
-        "share": 1.0,
-        "rgb": [
-          208,
-          196,
-          163
-        ],
-        "lab": [
-          79.27,
-          -0.99,
-          18.01
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B,-%D0%BA%D0%BB%D0%B5%D0%B9,-%D0%BA%D0%BB%D0%B5%D0%B5%D0%B2%D0%BE%D0%B9-%D0%BF%D0%B8%D1%81%D1%82%D0%BE%D0%BB%D0%B5%D1%82,-%D1%81%D0%BA%D0%BE%D1%82%D1%87,-%D0%B4%D1%8B%D1%80%D0%BE%D0%BA%D0%BE%D0%BB%D1%8B/%D1%81%D0%B2%D1%96%D1%82%D0%BB%D0%BE%D0%B4%D1%96%D0%BE%D0%B4%D0%BD%D1%96-%D1%81%D0%B2%D1%96%D1%82%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%B8%D0%BA%D1%80%D0%B0%D1%81%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D1%83%D0%BD%D0%BA%D1%96%D0%B2-%D1%82%D0%B5%D0%BF%D0%BB%D0%B5-%D1%81%D0%B2%D1%96%D1%82%D0%BB%D0%BE-3-%D0%B7%D0%BE%D0%BD%D0%BD%D0%B8%D0%B9-%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B8%D0%BA%D0%B0%D1%87-3-%D0%BC-30-%D0%BB-detail.html",
-    "title_uk": null
-  },
-  {
     "title": "Семейка куриная в гнезде 14х7х6см L00552",
     "sku": "",
     "product_url": "https://decor-opt.com.ua/novinki/paskhalnyj-dekor/%D1%8F%D0%B9%D1%86%D0%B0-%D1%81-%D0%B2%D0%BA%D1%80%D0%B0%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8-4,0%D1%81%D0%BC-12%D1%88%D1%82-l00534-17444-17447-detail.html",
@@ -323936,7 +324049,7 @@
     "colors": [],
     "status": "review: no non-gray product pixels",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%B4%D0%BB%D1%8F-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA%D1%83%D0%BA%D0%BE%D0%BB/%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%B0%D1%80%D0%B8%D0%BA%D0%BE%D0%B2-%D0%BA%D1%83%D0%BA%D0%BE%D0%BB/%D1%81%D0%B8%D0%BB%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%D1%8F-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B0-%D0%BF%D0%B0%D1%80%D0%B8%D0%BA%D0%B0-%D0%BA%D1%83%D0%BA%D0%BE%D0%BB-3,0%D1%81%D0%BC-detail.html",
-    "title_uk": "Силіконова основа для перуки для ляльок 3,0см"
+    "title_uk": null
   },
   {
     "title": "Силиконовая основа парика кукол 6,0 см",
@@ -325945,6 +326058,87 @@
     "status": "ok",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D1%8B%D0%B5-%D0%B8%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0-%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8/%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%BA%D0%B8-%D0%B8-%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%8D%D1%82%D0%BA%D0%B8-%D0%B4%D0%BB%D1%8F-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0/%D1%81%D0%BB%D0%BE%D0%BD-%D0%BF%D0%BE%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%B7%D0%B0%D0%BC%D0%B5%D1%82%D0%BE%D0%BA-8%D1%858%D1%858%D1%81%D0%BC-detail.html",
     "title_uk": "Підставка для нотаток слона 8х8х8см"
+  },
+  {
+    "title": "Снег искусственный спрей 150 мл (Бельгия)",
+    "sku": "",
+    "product_url": "https://decor-opt.com.ua/novinki/%D0%BA-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%BC-%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC/zimnij-dekor/%D1%81%D0%BD%D0%B5%D0%B3-%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D1%81%D0%BF%D1%80%D0%B5%D0%B9-150-%D0%BC%D0%BB-6118-6121-9050-detail.html",
+    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/%D0%98%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20001%20copy16_600x0.jpg",
+    "photo_index": 1,
+    "colors": [
+      {
+        "hex": "#3E445E",
+        "hue_deg": 228.8,
+        "hue_from_deg": 216.8,
+        "hue_to_deg": 240.8,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 21.2,
+        "lightness_to": 37.2,
+        "lab_hue_deg": 286.4,
+        "share": 0.511,
+        "rgb": [
+          62,
+          68,
+          94
+        ],
+        "lab": [
+          29.21,
+          4.85,
+          -16.52
+        ]
+      },
+      {
+        "hex": "#955144",
+        "hue_deg": 9.6,
+        "hue_from_deg": 357.6,
+        "hue_to_deg": 21.6,
+        "hue_wraps_zero": true,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 34.3,
+        "lightness_to": 50.3,
+        "lab_hue_deg": 37.2,
+        "share": 0.3012,
+        "rgb": [
+          149,
+          81,
+          68
+        ],
+        "lab": [
+          42.32,
+          26.86,
+          20.38
+        ]
+      },
+      {
+        "hex": "#AC985F",
+        "hue_deg": 44.4,
+        "hue_from_deg": 32.4,
+        "hue_to_deg": 56.4,
+        "hue_wraps_zero": false,
+        "delta_e_likely": 10.0,
+        "delta_e_review": 15.0,
+        "lightness_from": 55.4,
+        "lightness_to": 71.4,
+        "lab_hue_deg": 90.7,
+        "share": 0.1878,
+        "rgb": [
+          172,
+          152,
+          95
+        ],
+        "lab": [
+          63.36,
+          -0.39,
+          32.63
+        ]
+      }
+    ],
+    "status": "ok",
+    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BA-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%BC-%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC/zimnij-dekor/%D1%81%D0%BD%D0%B5%D0%B3-%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D1%81%D0%BF%D1%80%D0%B5%D0%B9-150-%D0%BC%D0%BB-6118-6121-9050-detail.html",
+    "title_uk": null
   },
   {
     "title": "Снеговик пенопластовый 9 см",
@@ -343128,7 +343322,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D1%84%D0%B5%D1%82%D1%80-%D0%B8-%D0%B8%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F/fetr-i-pomponi/%D1%84%D0%B5%D1%82%D1%80-%D0%B0%D1%81%D0%BE%D1%80%D1%82%D1%96-40%D1%8550%D1%81%D0%BC-0,8%D0%BC%D0%BC-1%D1%88%D1%82-detail.html",
-    "title_uk": "Фетр асорті 40х50см 0,8мм/1шт"
+    "title_uk": null
   },
   {
     "title": "Фетр белый 20х30см 0,8мм/10шт F31",
@@ -343244,7 +343438,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D1%84%D0%B5%D1%82%D1%80-%D0%B8-%D0%B8%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F/fetr-i-pomponi/fetr-v-ass-15kh15sm-1mm-40tsvetov-3228-detail.html",
-    "title_uk": "Фетр в асс. з малюнком 15х15см/1мм/27 кольорів"
+    "title_uk": null
   },
   {
     "title": "Фетр в асс.горох 30х30см/1мм/11шт",
@@ -343255,7 +343449,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D1%84%D0%B5%D1%82%D1%80-%D0%B8-%D0%B8%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F/fetr-i-pomponi/%D1%84%D0%B5%D1%82%D1%80-%D0%B2-%D0%B0%D1%81%D1%81-%D0%B3%D0%BE%D1%80%D0%BE%D1%85-30%D1%8530%D1%81%D0%BC-1%D0%BC%D0%BC-11%D1%88%D1%82-detail.html",
-    "title_uk": "Фетр в.горох 30х30см/1мм/11шт"
+    "title_uk": null
   },
   {
     "title": "Фетр в асс.сердечки 30х30см/1мм/8шт",
@@ -343266,7 +343460,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D1%84%D0%B5%D1%82%D1%80-%D0%B8-%D0%B8%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F/fetr-i-pomponi/%D1%84%D0%B5%D1%82%D1%80-%D0%B7-%D1%81%D0%B5%D1%80%D0%B4%D0%B5%D1%87%D0%BA%D0%B0%D0%BC%D0%B8-30%D1%8530%D1%81%D0%BC-1%D0%BC%D0%BC-8%D1%88%D1%82-detail.html",
-    "title_uk": "Фетр з сердечками 30х30см/1мм/8шт"
+    "title_uk": null
   },
   {
     "title": "Фетр в асс.цветочки 30х30см/1мм/8шт",
@@ -343277,7 +343471,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D1%84%D0%B5%D1%82%D1%80-%D0%B8-%D0%B8%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F/fetr-i-pomponi/%D1%84%D0%B5%D1%82%D1%80-%D0%B7-%D0%BA%D0%B2%D1%96%D1%82%D0%B0%D0%BC%D0%B8-30%D1%8530%D1%81%D0%BC-1%D0%BC%D0%BC-8%D1%88%D1%82-detail.html",
-    "title_uk": "Фетр з квітами 30х30см/1мм/8шт"
+    "title_uk": null
   },
   {
     "title": "Фетр в рулоне 84см/35м 1 мм",
@@ -344101,7 +344295,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D1%84%D0%B5%D1%82%D1%80-%D0%B8-%D0%B8%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F/fetr-i-pomponi/%D1%84%D0%B5%D1%82%D1%80-%D0%B2-%D0%B0%D1%81%D1%81-%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D1%8B-30%D1%8530%D1%81%D0%BC-1%D0%BC%D0%BC-8%D1%88%D1%82-4197-detail.html",
-    "title_uk": "Фетр м'який з малюнком 30х30см/1мм/5шт"
+    "title_uk": null
   },
   {
     "title": "Фетр мягкий оттенки голубого 30х30см/1,5мм/12 шт",
@@ -344392,7 +344586,7 @@
     "colors": [],
     "status": "review: no non-gray product pixels",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D1%84%D0%B5%D1%82%D1%80-%D0%B8-%D0%B8%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F/fetr-i-pomponi/%D1%84%D0%B5%D1%82%D1%80-%D1%81%D0%B2%D0%B5%D1%82%D0%BB%D0%BE-%D1%81%D0%B5%D1%80%D1%8B%D0%B9-40%D1%8550%D1%81%D0%BC-1,0%D0%BC%D0%BC-20%D1%88%D1%82-f82-14814-detail.html",
-    "title_uk": "Фетр світло-сірий 40х50см 1,0мм/20шт F82"
+    "title_uk": null
   },
   {
     "title": "Фетр светлый микс 20х30см 0,8мм/10шт",
@@ -344566,7 +344760,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D1%84%D0%B5%D1%82%D1%80-%D0%B8-%D0%B8%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F/fetr-i-pomponi/%D1%84%D0%B5%D1%82%D1%80-%D0%B2-%D0%B0%D1%81%D1%81-15%D1%8515%D1%81%D0%BC-3%D0%BC%D0%BC-10%D1%88%D1%82-detail.html",
-    "title_uk": "Фетр середньої м'якості мікс кольорів 15х15см/3мм/10шт"
+    "title_uk": null
   },
   {
     "title": "Фетр темно-вишневый 40х50см 1,0мм/20шт F03",
@@ -348441,7 +348635,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BA-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%BC-%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC/zimnij-dekor/%D1%84%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%96-%D0%BF%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B8-%D0%BE%D0%BA%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D0%B2%D1%96-%D0%B0%D1%81%D0%BE%D1%80%D1%82%D1%96-1,5%D1%81%D0%BC-1000%D1%88%D1%82-detail.html",
-    "title_uk": "Фетрові помпони оксамитові асорті 1,5см/1000шт"
+    "title_uk": null
   },
   {
     "title": "Фетровые помпоны бархатные ассорти 1,5см/1000шт",
@@ -348452,7 +348646,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D1%84%D0%B5%D1%82%D1%80-%D0%B8-%D0%B8%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F/%D1%84%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%8B%D0%B5-%D0%BA%D1%80%D1%83%D0%B3%D0%B8-%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D1%8B/%D1%84%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%96-%D0%BF%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B8-%D0%BE%D0%BA%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D0%B2%D1%96-%D0%B0%D1%81%D0%BE%D1%80%D1%82%D1%96-1,5%D1%81%D0%BC-1000%D1%88%D1%82-detail.html",
-    "title_uk": "Фетрові помпони оксамитові асорті 1,5см/1000шт"
+    "title_uk": null
   },
   {
     "title": "Фетровые помпоны бархатные ассорти 1см/2000шт",
@@ -348463,7 +348657,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D1%84%D0%B5%D1%82%D1%80-%D0%B8-%D0%B8%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F/%D1%84%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%8B%D0%B5-%D0%BA%D1%80%D1%83%D0%B3%D0%B8-%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D1%8B/%D1%84%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%8B%D0%B5-%D0%BF%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D1%8B-%D0%B1%D0%B0%D1%80%D1%85%D0%B0%D1%82%D0%BD%D1%8B%D0%B5-%D0%B0%D1%81%D1%81%D0%BE%D1%80%D1%82%D0%B8-1%D1%81%D0%BC-2000%D1%88%D1%82-detail.html",
-    "title_uk": "Помпони з фетру оксамитове асорті 1см/2000шт"
+    "title_uk": null
   },
   {
     "title": "Фетровые помпоны бархатные ассорти 2,0см/500шт",
@@ -348474,7 +348668,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BA-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%BC-%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC/zimnij-dekor/%D1%84%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%96-%D0%BF%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B8-%D0%BE%D0%BA%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D0%B2%D1%96-%D0%B0%D1%81%D0%BE%D1%80%D1%82%D1%96-2,0%D1%81%D0%BC-500%D1%88%D1%82-detail.html",
-    "title_uk": "Фетрові помпони оксамитові асорті 2,0см/500шт"
+    "title_uk": null
   },
   {
     "title": "Фетровые помпоны бархатные ассорти 2,0см/500шт",
@@ -348485,7 +348679,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D1%84%D0%B5%D1%82%D1%80-%D0%B8-%D0%B8%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F/%D1%84%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%8B%D0%B5-%D0%BA%D1%80%D1%83%D0%B3%D0%B8-%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D1%8B/%D1%84%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%96-%D0%BF%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B8-%D0%BE%D0%BA%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D0%B2%D1%96-%D0%B0%D1%81%D0%BE%D1%80%D1%82%D1%96-2,0%D1%81%D0%BC-500%D1%88%D1%82-detail.html",
-    "title_uk": "Фетрові помпони оксамитові асорті 2,0см/500шт"
+    "title_uk": null
   },
   {
     "title": "Фетровые помпоны бархатные ассорти 2,5см/250шт",
@@ -348496,7 +348690,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BA-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%BC-%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC/zimnij-dekor/%D1%84%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%96-%D0%BF%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B8-%D0%BE%D0%BA%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D0%B2%D1%96-%D0%B0%D1%81%D0%BE%D1%80%D1%82%D1%96-2,5%D1%81%D0%BC-250%D1%88%D1%82-detail.html",
-    "title_uk": "Фетрові помпони оксамитові асорті 2,5см/250шт"
+    "title_uk": null
   },
   {
     "title": "Фетровые помпоны бархатные ассорти 2,5см/250шт",
@@ -348507,7 +348701,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D1%84%D0%B5%D1%82%D1%80-%D0%B8-%D0%B8%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F/%D1%84%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%8B%D0%B5-%D0%BA%D1%80%D1%83%D0%B3%D0%B8-%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D1%8B/%D1%84%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%96-%D0%BF%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B8-%D0%BE%D0%BA%D1%81%D0%B0%D0%BC%D0%B8%D1%82%D0%BE%D0%B2%D1%96-%D0%B0%D1%81%D0%BE%D1%80%D1%82%D1%96-2,5%D1%81%D0%BC-250%D1%88%D1%82-detail.html",
-    "title_uk": "Фетрові помпони оксамитові асорті 2,5см/250шт"
+    "title_uk": null
   },
   {
     "title": "Фетровые помпоны бархатные белые 1,5см/1000шт",
@@ -351055,146 +351249,6 @@
     "status": "ok",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80/%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%BA%D0%B8-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D1%8B%D0%B5-wow-33%D1%8544%D0%BC%D0%BC-1%D1%88%D1%82-%D0%B4%D0%BB%D1%8F-%D0%B4%D0%B5%D0%BA%D1%83%D0%BF%D0%B0%D0%B6%D0%B0-detail.html",
     "title_uk": "Дерев'яні фігурки WOW 33х44мм/1шт для декупажу"
-  },
-  {
-    "title": "Фигурки деревянные для декупажа Ангелочек 5см/48шт №1",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80/%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%BA%D0%B8-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B4%D0%B5%D0%BA%D1%83%D0%BF%D0%B0%D0%B6%D0%B0-%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D0%BE%D1%87%D0%B5%D0%BA-5%D1%81%D0%BC-48%D1%88%D1%82-1-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20251030_134642%20copy_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#E3E2DE",
-        "hue_deg": null,
-        "hue_from_deg": null,
-        "hue_to_deg": null,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 81.9,
-        "lightness_to": 97.9,
-        "lab_hue_deg": null,
-        "share": 1.0,
-        "rgb": [
-          227,
-          226,
-          222
-        ],
-        "lab": [
-          89.86,
-          -0.37,
-          2.06
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80/%D1%84%D1%96%D0%B3%D1%83%D1%80%D0%BA%D0%B8-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D1%96-%D0%B4%D0%BB%D1%8F-%D0%B4%D0%B5%D0%BA%D1%83%D0%BF%D0%B0%D0%B6%D1%83-%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D0%B8%D0%BA-5%D1%81%D0%BC-48%D1%88%D1%82-1-detail.html",
-    "title_uk": "Фігурки дерев'яні для декупажу Ангелик 5см/48шт №1"
-  },
-  {
-    "title": "Фигурки деревянные для декупажа Ангелочек 5см/48шт №1",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/%D0%BA-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%BC-%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC/zimnij-dekor/%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%BA%D0%B8-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B4%D0%B5%D0%BA%D1%83%D0%BF%D0%B0%D0%B6%D0%B0-%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D0%BE%D1%87%D0%B5%D0%BA-5%D1%81%D0%BC-48%D1%88%D1%82-1-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20251030_134642%20copy_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#E3E2DE",
-        "hue_deg": null,
-        "hue_from_deg": null,
-        "hue_to_deg": null,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 81.9,
-        "lightness_to": 97.9,
-        "lab_hue_deg": null,
-        "share": 1.0,
-        "rgb": [
-          227,
-          226,
-          222
-        ],
-        "lab": [
-          89.86,
-          -0.37,
-          2.06
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BA-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%BC-%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC/zimnij-dekor/%D1%84%D1%96%D0%B3%D1%83%D1%80%D0%BA%D0%B8-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D1%96-%D0%B4%D0%BB%D1%8F-%D0%B4%D0%B5%D0%BA%D1%83%D0%BF%D0%B0%D0%B6%D1%83-%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D0%B8%D0%BA-5%D1%81%D0%BC-48%D1%88%D1%82-1-detail.html",
-    "title_uk": "Фігурки дерев'яні для декупажу Ангелик 5см/48шт №1"
-  },
-  {
-    "title": "Фигурки деревянные для декупажа Ангелочек 5см/48шт №2",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80/%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%BA%D0%B8-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B4%D0%B5%D0%BA%D1%83%D0%BF%D0%B0%D0%B6%D0%B0-%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D0%BE%D1%87%D0%B5%D0%BA-5%D1%81%D0%BC-48%D1%88%D1%82-2-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20251030_135821%20copy_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#E4E3DF",
-        "hue_deg": null,
-        "hue_from_deg": null,
-        "hue_to_deg": null,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 82.2,
-        "lightness_to": 98.2,
-        "lab_hue_deg": null,
-        "share": 1.0,
-        "rgb": [
-          228,
-          227,
-          223
-        ],
-        "lab": [
-          90.16,
-          -0.37,
-          2.06
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80/%D1%84%D1%96%D0%B3%D1%83%D1%80%D0%BA%D0%B8-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D1%96-%D0%B4%D0%BB%D1%8F-%D0%B4%D0%B5%D0%BA%D1%83%D0%BF%D0%B0%D0%B6%D1%83-%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB-5%D1%81%D0%BC-48%D1%88%D1%82-2-detail.html",
-    "title_uk": "Фігурки дерев'яні для декупажу Ангел 5см/48шт №2"
-  },
-  {
-    "title": "Фигурки деревянные для декупажа Ангелочек 5см/48шт №2",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/%D0%BA-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%BC-%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC/zimnij-dekor/%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%BA%D0%B8-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B4%D0%B5%D0%BA%D1%83%D0%BF%D0%B0%D0%B6%D0%B0-%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D0%BE%D1%87%D0%B5%D0%BA-5%D1%81%D0%BC-48%D1%88%D1%82-2-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20251030_135821%20copy_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#E4E3DF",
-        "hue_deg": null,
-        "hue_from_deg": null,
-        "hue_to_deg": null,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 82.2,
-        "lightness_to": 98.2,
-        "lab_hue_deg": null,
-        "share": 1.0,
-        "rgb": [
-          228,
-          227,
-          223
-        ],
-        "lab": [
-          90.16,
-          -0.37,
-          2.06
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BA-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%BC-%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC/zimnij-dekor/%D1%84%D1%96%D0%B3%D1%83%D1%80%D0%BA%D0%B8-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D1%96-%D0%B4%D0%BB%D1%8F-%D0%B4%D0%B5%D0%BA%D1%83%D0%BF%D0%B0%D0%B6%D1%83-%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB-5%D1%81%D0%BC-48%D1%88%D1%82-2-detail.html",
-    "title_uk": "Фігурки дерев'яні для декупажу Ангел 5см/48шт №2"
   },
   {
     "title": "Фигурки деревянные для декупажа Домик 3х2,8см/1шт",
@@ -354153,7 +354207,7 @@
     "colors": [],
     "status": "review: no non-gray product pixels",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D1%84%D0%BE%D0%B0%D0%BC%D0%B8%D1%80%D0%B0%D0%BD/%D1%84%D0%BE%D0%B0%D0%BC%D0%B8%D1%80%D0%B0%D0%BD-%D1%81-%D0%B3%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%BE%D0%BC-%D1%81%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D0%BE-2%D0%BC%D0%BC-20%D1%8530%D1%81%D0%BC-10%D1%88%D1%82-6170-detail.html",
-    "title_uk": "Фоаміран з блискітками сріблястий 1,8мм/20х30см/10шт"
+    "title_uk": null
   },
   {
     "title": "Фоамиран с глитером синий 2мм/20х30см/10шт/024",
@@ -354319,64 +354373,6 @@
     "title_uk": null
   },
   {
-    "title": "Фонарь зеленый декоративный из сотовой бумаги ø40х70 см С12502",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%BD,-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B0,-%D0%B1%D1%83%D0%BC%D0%B0%D0%B6%D0%BD%D1%8B%D0%B5-%D1%83%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/%D1%84%D0%BE%D0%BD%D0%B0%D1%80%D1%8C-%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9-%D0%B8%D0%B7-%D1%81%D0%BE%D1%82%D0%BE%D0%B2%D0%BE%D0%B9-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B8-%C3%B840%D1%8570-%D1%81%D0%BC-%D1%8112502-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/%D0%B7%D0%B5%D0%BB70%20copy1_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#151515",
-        "hue_deg": null,
-        "hue_from_deg": null,
-        "hue_to_deg": null,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 0.0,
-        "lightness_to": 14.8,
-        "lab_hue_deg": null,
-        "share": 0.667,
-        "rgb": [
-          21,
-          21,
-          21
-        ],
-        "lab": [
-          6.77,
-          0.0,
-          -0.0
-        ]
-      },
-      {
-        "hex": "#08382E",
-        "hue_deg": 167.5,
-        "hue_from_deg": 155.5,
-        "hue_to_deg": 179.5,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 12.5,
-        "lightness_to": 28.5,
-        "lab_hue_deg": 174.4,
-        "share": 0.333,
-        "rgb": [
-          8,
-          56,
-          46
-        ],
-        "lab": [
-          20.49,
-          -18.5,
-          1.82
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%BD,-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B0,-%D0%B1%D1%83%D0%BC%D0%B0%D0%B6%D0%BD%D1%8B%D0%B5-%D1%83%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/%D0%BB%D1%96%D1%85%D1%82%D0%B0%D1%80-%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B9-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8%D0%B9-%D1%96%D0%B7-%D1%81%D1%82%D1%96%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-%D0%BF%D0%B0%D0%BF%D0%B5%D1%80%D1%83-%C3%B840%D1%8570-%D1%81%D0%BC-%D1%8112502-detail.html",
-    "title_uk": "Ліхтар зелений декоративний із стільникового паперу ø40х70 см С12502"
-  },
-  {
     "title": "Фонарь красный декоративный из сотовой бумаги ø28х50 см С12501",
     "sku": "",
     "product_url": "https://decor-opt.com.ua/novinki/%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%BD,-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B0,-%D0%B1%D1%83%D0%BC%D0%B0%D0%B6%D0%BD%D1%8B%D0%B5-%D1%83%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/%D1%84%D0%BE%D0%BD%D0%B0%D1%80%D1%8C-%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9-%D0%B8%D0%B7-%D1%81%D0%BE%D1%82%D0%BE%D0%B2%D0%BE%D0%B9-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B8-%C3%B828%D1%8550-%D1%81%D0%BC-%D1%8112501-detail.html",
@@ -354409,145 +354405,6 @@
     ],
     "status": "ok",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%BD,-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B0,-%D0%B1%D1%83%D0%BC%D0%B0%D0%B6%D0%BD%D1%8B%D0%B5-%D1%83%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/%D0%BB%D1%96%D1%85%D1%82%D0%B0%D1%80-%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D0%B9-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8%D0%B9-%D1%96%D0%B7-%D1%81%D1%82%D1%96%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-%D0%BF%D0%B0%D0%BF%D0%B5%D1%80%D1%83-%C3%B828%D1%8550-%D1%81%D0%BC-%D1%8112501-detail.html",
-    "title_uk": null
-  },
-  {
-    "title": "Фонарь красный декоративный из сотовой бумаги ø40х70 см С12502",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%BD,-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B0,-%D0%B1%D1%83%D0%BC%D0%B0%D0%B6%D0%BD%D1%8B%D0%B5-%D1%83%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/%D1%84%D0%BE%D0%BD%D0%B0%D1%80%D1%8C-%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9-%D0%B8%D0%B7-%D1%81%D0%BE%D1%82%D0%BE%D0%B2%D0%BE%D0%B9-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B8-%C3%B840%D1%8570-%D1%81%D0%BC-%D1%8112502-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/%D1%87%D0%B5%D1%80701%20copy_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#1C1C1C",
-        "hue_deg": null,
-        "hue_from_deg": null,
-        "hue_to_deg": null,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 2.3,
-        "lightness_to": 18.3,
-        "lab_hue_deg": null,
-        "share": 0.6441,
-        "rgb": [
-          28,
-          28,
-          28
-        ],
-        "lab": [
-          10.27,
-          0.0,
-          -0.0
-        ]
-      },
-      {
-        "hex": "#63090C",
-        "hue_deg": 358.0,
-        "hue_from_deg": 346.0,
-        "hue_to_deg": 10.0,
-        "hue_wraps_zero": true,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 11.6,
-        "lightness_to": 27.6,
-        "lab_hue_deg": 32.8,
-        "share": 0.3559,
-        "rgb": [
-          99,
-          9,
-          12
-        ],
-        "lab": [
-          19.61,
-          38.26,
-          24.68
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%BD,-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B0,-%D0%B1%D1%83%D0%BC%D0%B0%D0%B6%D0%BD%D1%8B%D0%B5-%D1%83%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/%D0%BB%D1%96%D1%85%D1%82%D0%B0%D1%80-%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D0%B9-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8%D0%B9-%D1%96%D0%B7-%D1%81%D1%82%D1%96%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-%D0%BF%D0%B0%D0%BF%D0%B5%D1%80%D1%83-%C3%B840%D1%8570-%D1%81%D0%BC-%D1%8112502-detail.html",
-    "title_uk": "Ліхтар червоний декоративний із стільникового паперу ø40х70 см С12502"
-  },
-  {
-    "title": "Фонарь красный декоративный из сотовой бумаги ø50х90 см С12503",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%BD,-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B0,-%D0%B1%D1%83%D0%BC%D0%B0%D0%B6%D0%BD%D1%8B%D0%B5-%D1%83%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/%D1%84%D0%BE%D0%BD%D0%B0%D1%80%D1%8C-%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9-%D0%B8%D0%B7-%D1%81%D0%BE%D1%82%D0%BE%D0%B2%D0%BE%D0%B9-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B8-%C3%B850%D1%8590-%D1%81%D0%BC-%D1%8112503-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/%D1%87%D0%B5%D1%8090%20copy_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#64080D",
-        "hue_deg": 356.7,
-        "hue_from_deg": 344.7,
-        "hue_to_deg": 8.7,
-        "hue_wraps_zero": true,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 11.7,
-        "lightness_to": 27.7,
-        "lab_hue_deg": 32.2,
-        "share": 0.3953,
-        "rgb": [
-          100,
-          8,
-          13
-        ],
-        "lab": [
-          19.74,
-          38.79,
-          24.41
-        ]
-      },
-      {
-        "hex": "#171717",
-        "hue_deg": null,
-        "hue_from_deg": null,
-        "hue_to_deg": null,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 0.0,
-        "lightness_to": 15.7,
-        "lab_hue_deg": null,
-        "share": 0.341,
-        "rgb": [
-          23,
-          23,
-          23
-        ],
-        "lab": [
-          7.74,
-          0.0,
-          -0.0
-        ]
-      },
-      {
-        "hex": "#DEDAD8",
-        "hue_deg": null,
-        "hue_from_deg": null,
-        "hue_to_deg": null,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 79.3,
-        "lightness_to": 95.3,
-        "lab_hue_deg": null,
-        "share": 0.2638,
-        "rgb": [
-          222,
-          218,
-          216
-        ],
-        "lab": [
-          87.33,
-          1.19,
-          1.45
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%BD,-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B0,-%D0%B1%D1%83%D0%BC%D0%B0%D0%B6%D0%BD%D1%8B%D0%B5-%D1%83%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/%D0%BB%D1%96%D1%85%D1%82%D0%B0%D1%80-%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D0%B9-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8%D0%B9-%D1%96%D0%B7-%D1%81%D1%82%D1%96%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-%D0%BF%D0%B0%D0%BF%D0%B5%D1%80%D1%83-%C3%B850%D1%8590-%D1%81%D0%BC-%D1%8112503-detail.html",
     "title_uk": null
   },
   {
@@ -360298,41 +360155,6 @@
     "status": "ok",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BA-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%BC-%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC/zimnij-dekor/%D0%BA%D1%83%D0%BB%D1%8F-%D0%B7-%D0%BF%D1%96%D0%BD%D0%BE%D0%BF%D0%BE%D0%BB%D1%96%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%BB%D1%83-12-%D1%81%D0%BC-detail.html",
     "title_uk": "Куля з пінополістиролу 12 см"
-  },
-  {
-    "title": "Шар пенопластовый 15 см",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/izdeliya-iz-penoplasta/krugi/b-15-shar-penoplastovyj-15-sm-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/20251002_135342%20copy1_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#E1E0DC",
-        "hue_deg": null,
-        "hue_from_deg": null,
-        "hue_to_deg": null,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 81.2,
-        "lightness_to": 97.2,
-        "lab_hue_deg": null,
-        "share": 1.0,
-        "rgb": [
-          225,
-          224,
-          220
-        ],
-        "lab": [
-          89.15,
-          -0.37,
-          2.06
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/izdeliya-iz-penoplasta/krugi/%D0%BA%D1%83%D0%BB%D1%8F-%D0%B7-%D0%BF%D1%96%D0%BD%D0%BE%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D1%83-15-%D1%81%D0%BC-detail.html",
-    "title_uk": null
   },
   {
     "title": "Шар пенопластовый 6см",
@@ -367554,7 +367376,7 @@
     "colors": [],
     "status": "review: assortment photo",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%BA-%D1%81%D0%B2%D0%B0%D0%B4%D0%B5%D0%B1%D0%BD%D0%BE%D0%BC%D1%83-%D1%83%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D1%8E/yubka-dlya-mikrofona-assort-detail.html",
-    "title_uk": "Спідниця для мікрофону ассорт."
+    "title_uk": null
   },
   {
     "title": "Яблоки в сахаре 4,0см/100шт",
@@ -372384,64 +372206,6 @@
     "title_uk": "Ялинка бордова з блиском декоративна зі стільникового паперу ø32х37,5 см С12301"
   },
   {
-    "title": "Ёлка бордовая с блеском декоративная из сотовой бумаги ø80х110 см С12413",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%BD,-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B0,-%D0%B1%D1%83%D0%BC%D0%B0%D0%B6%D0%BD%D1%8B%D0%B5-%D1%83%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/%D1%91%D0%BB%D0%BA%D0%B0-%D0%B1%D0%BE%D1%80%D0%B4%D0%BE%D0%B2%D0%B0%D1%8F-%D1%81-%D0%B1%D0%BB%D0%B5%D1%81%D0%BA%D0%BE%D0%BC-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B8%D0%B7-%D1%81%D0%BE%D1%82%D0%BE%D0%B2%D0%BE%D0%B9-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B8-%C3%B880%D1%85110-%D1%81%D0%BC-%D1%8112413-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/16_01_25%20copy_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#540E17",
-        "hue_deg": 352.3,
-        "hue_from_deg": 340.3,
-        "hue_to_deg": 4.3,
-        "hue_wraps_zero": true,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 8.9,
-        "lightness_to": 24.9,
-        "lab_hue_deg": 23.5,
-        "share": 0.87,
-        "rgb": [
-          84,
-          14,
-          23
-        ],
-        "lab": [
-          16.88,
-          32.31,
-          14.03
-        ]
-      },
-      {
-        "hex": "#D5D1D2",
-        "hue_deg": null,
-        "hue_from_deg": null,
-        "hue_to_deg": null,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 76.1,
-        "lightness_to": 92.1,
-        "lab_hue_deg": null,
-        "share": 0.13,
-        "rgb": [
-          213,
-          209,
-          210
-        ],
-        "lab": [
-          84.07,
-          1.54,
-          -0.02
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%BD,-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B0,-%D0%B1%D1%83%D0%BC%D0%B0%D0%B6%D0%BD%D1%8B%D0%B5-%D1%83%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/%D1%8F%D0%BB%D0%B8%D0%BD%D0%BA%D0%B0-%D0%B1%D0%BE%D1%80%D0%B4%D0%BE%D0%B2%D0%B0-%D0%B7-%D0%B1%D0%BB%D0%B8%D1%81%D0%BA%D0%BE%D0%BC-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0-%D1%96%D0%B7-%D1%81%D1%82%D1%96%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-%D0%BF%D0%B0%D0%BF%D0%B5%D1%80%D1%83-%C3%B880%D1%85110-%D1%81%D0%BC-%D1%8112413-detail.html",
-    "title_uk": "Ялинка бордова з блиском декоративна із стільникового паперу ø80х110 см С12413"
-  },
-  {
     "title": "Ёлка зеленая декоративная из сотовой бумаги ø100х150 см С12424",
     "sku": "",
     "product_url": "https://decor-opt.com.ua/novinki/%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%BD,-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B0,-%D0%B1%D1%83%D0%BC%D0%B0%D0%B6%D0%BD%D1%8B%D0%B5-%D1%83%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/%D1%91%D0%BB%D0%BA%D0%B0-%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D0%B0%D1%8F-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B8%D0%B7-%D1%81%D0%BE%D1%82%D0%BE%D0%B2%D0%BE%D0%B9-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B8-%C3%B8100%D1%85150-%D1%81%D0%BC-%D1%8112424-detail.html",
@@ -372753,64 +372517,6 @@
     "status": "ok",
     "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%BD,-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B0,-%D0%B1%D1%83%D0%BC%D0%B0%D0%B6%D0%BD%D1%8B%D0%B5-%D1%83%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/%D1%8F%D0%BB%D0%B8%D0%BD%D0%BA%D0%B0-%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D0%B0-%D0%B7-%D0%B1%D0%BB%D0%B8%D1%81%D0%BA%D0%BE%D0%BC-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0-%D0%B7%D1%96-%D1%81%D1%82%D1%96%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-%D0%BF%D0%B0%D0%BF%D0%B5%D1%80%D1%83-%C3%B832%D1%8537,5-%D1%81%D0%BC-%D1%8112301-detail.html",
     "title_uk": "Ялинка зелена з блиском декоративна зі стільникового паперу ø32х37,5 см С12301"
-  },
-  {
-    "title": "Ёлка зеленая с блеском декоративная из сотовой бумаги ø80х110 см С12413",
-    "sku": "",
-    "product_url": "https://decor-opt.com.ua/novinki/%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%BD,-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B0,-%D0%B1%D1%83%D0%BC%D0%B0%D0%B6%D0%BD%D1%8B%D0%B5-%D1%83%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/%D1%91%D0%BB%D0%BA%D0%B0-%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D0%B0%D1%8F-%D1%81-%D0%B1%D0%BB%D0%B5%D1%81%D0%BA%D0%BE%D0%BC-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B8%D0%B7-%D1%81%D0%BE%D1%82%D0%BE%D0%B2%D0%BE%D0%B9-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B8-%C3%B880%D1%85110-%D1%81%D0%BC-%D1%8112413-detail.html",
-    "image_url": "https://decor-opt.com.ua/images/stories/virtuemart/product/resized/%D0%98%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20ChatGPT%206%20%D0%BE%D0%BA%D1%82.%202026%20%D0%B3.,%2016_01_51%20copy_600x0.jpg",
-    "photo_index": 1,
-    "colors": [
-      {
-        "hex": "#E0DCDB",
-        "hue_deg": null,
-        "hue_from_deg": null,
-        "hue_to_deg": null,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 80.0,
-        "lightness_to": 96.0,
-        "lab_hue_deg": null,
-        "share": 0.5643,
-        "rgb": [
-          224,
-          220,
-          219
-        ],
-        "lab": [
-          88.04,
-          1.18,
-          1.09
-        ]
-      },
-      {
-        "hex": "#080808",
-        "hue_deg": null,
-        "hue_from_deg": null,
-        "hue_to_deg": null,
-        "hue_wraps_zero": false,
-        "delta_e_likely": 10.0,
-        "delta_e_review": 15.0,
-        "lightness_from": 0.0,
-        "lightness_to": 10.1,
-        "lab_hue_deg": null,
-        "share": 0.4357,
-        "rgb": [
-          8,
-          8,
-          8
-        ],
-        "lab": [
-          2.06,
-          0.0,
-          0.0
-        ]
-      }
-    ],
-    "status": "ok",
-    "product_url_uk": "https://decor-opt.com.ua/uk/novinki/%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%BD,-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B0,-%D0%B1%D1%83%D0%BC%D0%B0%D0%B6%D0%BD%D1%8B%D0%B5-%D1%83%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/%D1%8F%D0%BB%D0%B8%D0%BD%D0%BA%D0%B0-%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D0%B0-%D0%B7-%D0%B1%D0%BB%D0%B8%D1%81%D0%BA%D0%BE%D0%BC-%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0-%D1%96%D0%B7-%D1%81%D1%82%D1%96%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-%D0%BF%D0%B0%D0%BF%D0%B5%D1%80%D1%83-%C3%B880%D1%85110-%D1%81%D0%BC-%D1%8112413-detail.html",
-    "title_uk": "Ялинка зелена з блиском декоративна із стільникового паперу ø80х110 см С12413"
   },
   {
     "title": "Ёлка красная декоративная из сотовой бумаги ø100х150 см С12424",
