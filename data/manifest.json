@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "version": "2026.11.30.a429f1d6",
-  "generatedAt": "2026-11-30T14:05:48.100473Z",
-  "products": 7211,
-  "coloredProducts": 7149,
+  "version": "2026.12.07.eb5b3bed",
+  "generatedAt": "2026-12-07T14:12:17.931285Z",
+  "products": 7209,
+  "coloredProducts": 7147,
   "reviewProducts": 62,
-  "ukLinkedProducts": 7211,
+  "ukLinkedProducts": 7209,
   "catalogUrl": "https://raw.githubusercontent.com/Bamg67/decorcolor-catalog-data/main/data/catalog-colors.json",
   "csvUrl": "https://raw.githubusercontent.com/Bamg67/decorcolor-catalog-data/main/data/catalog-colors.csv",
-  "sha256": "a429f1d6e90e37c388974ccae022cd0a5e6297a3699e973ce9e2153e98c0aa11",
+  "sha256": "eb5b3bed9eb5c0479f32fa7d0da5b49e4a6ad1606733328218b88157e00cdf74",
   "deltaELikely": 10,
   "deltaEReview": 15
 }
